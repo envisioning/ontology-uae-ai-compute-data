@@ -640,6 +640,18 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Country Group A:5 status removes per-shipment US export-license friction for G42, Core42, and local US subsidiaries, unlocking rapid frontier-GPU deployment as the first 200 MW of the UAE-US AI Campus enters commissioning, but the 270-day corporate governance clause creates a hard April 2027 compliance cliff that Core42 is reinforcing with TII sovereign-security controls.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260725-uae-country-group-a5",
+        "sig-20260918-core42-tii-sovereign-security",
+        "sig-20261209-g42-campus-commissioning-phase"
+      ],
+      "flip_conditions": [
+        "US Commerce certifies full compliance with the 270-day governance clause by April 2027, making UAE license-free GPU access permanent.",
+        "Washington suspends or narrows UAE A:5 privileges over third-party technology diversion concerns, reimposing shipment-by-shipment GPU licensing."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -652,6 +664,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Execution is strongly de-risked for 2027: Masdar and EWEC broke ground in Al Dhafra, closed $6.1B in bankable project finance across 13 banks, and locked in 7.5 GWh of Sungrow liquid-cooled BESS and 2.6 GW of inverters, while TAQA's 1 GW Al Dhafra OCGT (2027) provides backup grid firming during ramp-up.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260715-masdar-6-1b-rtc-close",
+        "sig-20260521-sungrow-masdar-7-5gwh-bess",
+        "sig-20251025-masdar-ewec-rtc-groundbreak",
+        "sig-20260102-ewec-taqa-al-dhafra-ocgt"
+      ],
+      "flip_conditions": [
+        "Battery supply-chain or desert commissioning delays push full 1 GW continuous RTC operations past Q4 2027, forcing heavier reliance on Al Dhafra OCGT gas firming.",
+        "Thermal degradation in Gulf summer heat forces derating of the 19 GWh BESS below the 24/7 1 GW baseload guarantee."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -664,6 +689,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "All four Barakah reactors (5.6 GW, ~40 TWh/yr, ~25% of UAE power) are running commercially with six additional KEPCO fuel cycles secured, AI operational tools (IONS and ENECIQ) and 36-agency drills bolstering resilience, and EWEC's quarterly CEC auctions letting US hyperscalers verify zero-carbon nuclear power for Scope 2 reporting.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261208-barakah-kepco-6-fuel-cycles",
+        "sig-20261218-barakah-36-agency-drill",
+        "sig-20260610-enec-presight-eneciq",
+        "sig-20261019-ewec-q4-cec-auction"
+      ],
+      "flip_conditions": [
+        "ENEC signs a binding EPC or licensing agreement for Barakah Unit 5-6 or commercial SMRs to expand firm nuclear baseload beyond 5.6 GW for the full 5 GW AI Campus.",
+        "Extended unscheduled reactor outages or Gulf seawater cooling limits reduce Barakah's summer capacity factor during peak AI campus load."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -676,6 +714,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "So far, UAE power and cooling infrastructure is staying ahead of compute: Khazna moved the first 200 MW of the 5 GW campus into electrical and liquid-cooling commissioning backed by AED 4.9B in new debt, while EWEC lifted 2035 targets to 35 GW+ solar / 15 GW BESS alongside 2.6 GW Taweelah C CCGT and Dubai's 2.485 US cents/kWh Phase 7 solar-storage benchmark.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261215-khazna-200mw-campus",
+        "sig-20261217-khazna-aed-4-9b-financing",
+        "sig-20260920-ewec-2035-solar-bess",
+        "sig-20261124-taweelah-c-2-11b-close"
+      ],
+      "flip_conditions": [
+        "Extreme summer wet-bulb temperatures force higher cooling PUE or water consumption at Khazna's commissioned 200 MW halls, slowing Stargate UAE's next 800 MW buildout.",
+        "Abu Dhabi transmission reinforcement lags EWEC's 14 GW 2030 solar target, creating local grid curtailment or connection queues for post-2027 campus phases."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -688,10 +739,82 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Abu Dhabi is synchronizing domestic buildout with reciprocal US deployment through parallel capital and anchor-tenant deals: MGX's $40B acquisition of Aligned Data Centres (6.4 GW+ in the US/LatAm) pairs with Microsoft's $15.2B / 200 MW UAE commitment and the 1 GW OpenAI-Oracle-NVIDIA Stargate UAE cluster.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260722-mgx-aligned-40bn-acquisition",
+        "sig-20250522-openai-stargate-uae",
+        "sig-20251105-msft-g42-200mw"
+      ],
+      "flip_conditions": [
+        "US CFIUS or export-control reviews restrict MGX's operational governance or IP transfer from Aligned Data Centres, weakening the reciprocal investment link.",
+        "Anchor hyperscalers slow Stargate UAE phases beyond the initial 200 MW if domestic enterprise demand or global AI training capex cools in 2027."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
+    {
+      "metric": "ewec_bess_target_gw",
+      "label": "EWEC 2035 BESS target",
+      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
+      "value": 8,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-ewec-taqa",
+      "as_of": "2026-05-05",
+      "source": "https://masdar.ae/en/news/newsroom/wec-and-masdar-forge-strategic-framework-to-scale-renewable-energy",
+      "visibility": "public"
+    },
+    {
+      "metric": "ewec_bess_target_gw",
+      "label": "EWEC 2035 BESS target",
+      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
+      "value": 15,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-ewec-taqa",
+      "as_of": "2026-09-24",
+      "source": "https://www.ess-news.com/2026/09/24/abu-dhabi-targets-15-gw-of-energy-storage-by-2035/",
+      "visibility": "public"
+    },
+    {
+      "metric": "ewec_solar_target_gw",
+      "label": "EWEC 2035 solar PV target",
+      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
+      "value": 18,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-ewec-taqa",
+      "as_of": "2024-12-31",
+      "source": "https://www.ess-news.com/2026/09/24/abu-dhabi-targets-15-gw-of-energy-storage-by-2035/",
+      "visibility": "public"
+    },
+    {
+      "metric": "ewec_solar_target_gw",
+      "label": "EWEC 2035 solar PV target",
+      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
+      "value": 30,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-ewec-taqa",
+      "as_of": "2026-05-05",
+      "source": "https://masdar.ae/en/news/newsroom/wec-and-masdar-forge-strategic-framework-to-scale-renewable-energy",
+      "visibility": "public"
+    },
+    {
+      "metric": "ewec_solar_target_gw",
+      "label": "EWEC 2035 solar PV target",
+      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
+      "value": 35,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-ewec-taqa",
+      "as_of": "2026-09-24",
+      "source": "https://www.ess-news.com/2026/09/24/abu-dhabi-targets-15-gw-of-energy-storage-by-2035/",
+      "visibility": "public"
+    },
     {
       "metric": "barakah_nuclear_capacity",
       "label": "Barakah commercial nuclear capacity",
@@ -748,92 +871,164 @@
       "status": "actual",
       "unit": "GW",
       "node_id": "res-barakah-plant",
+      "as_of": "2025-12-31",
+      "source": "https://www.thenationalnews.com/news/uae/2025/08/19/uae-barakah-nuclear-plant/",
+      "visibility": "public"
+    },
+    {
+      "metric": "barakah_nuclear_capacity",
+      "label": "Barakah commercial nuclear capacity",
+      "group": "Barakah Nuclear Energy Plant capacity (GW)",
+      "value": 5.6,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "res-barakah-plant",
       "as_of": "2026-12-08",
       "source": "https://www.uaeindustryinsider.com/guides/barakah-nuclear-energy-plant-in-numbers",
       "visibility": "public"
     },
     {
-      "metric": "ewec_solar_target_gw",
-      "label": "EWEC 2035 solar PV target",
-      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
-      "value": 18,
+      "metric": "barakah_nuclear_generation_twh",
+      "label": "Barakah annual nuclear electricity generation",
+      "group": "Barakah Nuclear Energy Plant generation (TWh)",
+      "value": 10.07,
       "status": "actual",
-      "unit": "GW",
-      "node_id": "unit-ewec-taqa",
+      "unit": "TWh",
+      "node_id": "res-barakah-plant",
+      "as_of": "2021-12-31",
+      "source": "https://www.theglobaleconomy.com/United-Arab-Emirates/nuclear_power_generation/",
+      "visibility": "public"
+    },
+    {
+      "metric": "barakah_nuclear_generation_twh",
+      "label": "Barakah annual nuclear electricity generation",
+      "group": "Barakah Nuclear Energy Plant generation (TWh)",
+      "value": 19.3,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "res-barakah-plant",
+      "as_of": "2022-12-31",
+      "source": "https://www.theglobaleconomy.com/United-Arab-Emirates/nuclear_power_generation/",
+      "visibility": "public"
+    },
+    {
+      "metric": "barakah_nuclear_generation_twh",
+      "label": "Barakah annual nuclear electricity generation",
+      "group": "Barakah Nuclear Energy Plant generation (TWh)",
+      "value": 33.06,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "res-barakah-plant",
+      "as_of": "2023-12-31",
+      "source": "https://www.theglobaleconomy.com/United-Arab-Emirates/nuclear_power_generation/",
+      "visibility": "public"
+    },
+    {
+      "metric": "barakah_nuclear_generation_twh",
+      "label": "Barakah annual nuclear electricity generation",
+      "group": "Barakah Nuclear Energy Plant generation (TWh)",
+      "value": 39,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "res-barakah-plant",
       "as_of": "2024-12-31",
-      "source": "https://www.ess-news.com/2026/09/24/abu-dhabi-targets-15-gw-of-energy-storage-by-2035/",
+      "source": "https://www.theglobaleconomy.com/United-Arab-Emirates/nuclear_power_generation/",
       "visibility": "public"
     },
     {
-      "metric": "ewec_solar_target_gw",
-      "label": "EWEC 2035 solar PV target",
-      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
-      "value": 30,
+      "metric": "barakah_nuclear_generation_twh",
+      "label": "Barakah annual nuclear electricity generation",
+      "group": "Barakah Nuclear Energy Plant generation (TWh)",
+      "value": 40,
       "status": "actual",
-      "unit": "GW",
-      "node_id": "unit-ewec-taqa",
-      "as_of": "2026-05-05",
-      "source": "https://masdar.ae/en/news/newsroom/wec-and-masdar-forge-strategic-framework-to-scale-renewable-energy",
+      "unit": "TWh",
+      "node_id": "res-barakah-plant",
+      "as_of": "2025-12-31",
+      "source": "https://www.thenationalnews.com/news/uae/2025/08/19/uae-barakah-nuclear-plant/",
       "visibility": "public"
     },
     {
-      "metric": "ewec_solar_target_gw",
-      "label": "EWEC 2035 solar PV target",
-      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
-      "value": 35,
+      "metric": "microsoft_uae_investment",
+      "label": "Microsoft UAE AI & cloud investment",
+      "group": "Sovereign & hyperscaler capital (billion USD)",
+      "value": 15.2,
       "status": "actual",
-      "unit": "GW",
-      "node_id": "unit-ewec-taqa",
-      "as_of": "2026-09-24",
-      "source": "https://www.ess-news.com/2026/09/24/abu-dhabi-targets-15-gw-of-energy-storage-by-2035/",
+      "unit": "billion USD",
+      "node_id": "off-sovereign-cloud",
+      "as_of": "2025-11-05",
+      "source": "https://techinformed.com/microsoft-g42-announce-200-megawatt-uae-data-center-expansion/",
       "visibility": "public"
     },
     {
-      "metric": "ewec_bess_target_gw",
-      "label": "EWEC 2035 BESS target",
-      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
-      "value": 8,
+      "metric": "khazna_ajman_qaj1_mw",
+      "label": "Khazna Ajman QAJ1 AI facility",
+      "group": "UAE AI compute buildout (MW)",
+      "value": 100,
       "status": "actual",
-      "unit": "GW",
-      "node_id": "unit-ewec-taqa",
-      "as_of": "2026-05-05",
-      "source": "https://masdar.ae/en/news/newsroom/wec-and-masdar-forge-strategic-framework-to-scale-renewable-energy",
+      "unit": "MW",
+      "node_id": "unit-khazna",
+      "as_of": "2026-12-15",
+      "source": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
       "visibility": "public"
     },
     {
-      "metric": "ewec_bess_target_gw",
-      "label": "EWEC 2035 BESS target",
-      "group": "Abu Dhabi EWEC solar PV target progression (GW)",
-      "value": 15,
+      "metric": "stargate_uae_cluster_mw",
+      "label": "Stargate UAE planned cluster",
+      "group": "UAE AI compute buildout (MW)",
+      "value": 1000,
       "status": "actual",
-      "unit": "GW",
-      "node_id": "unit-ewec-taqa",
-      "as_of": "2026-09-24",
-      "source": "https://www.ess-news.com/2026/09/24/abu-dhabi-targets-15-gw-of-energy-storage-by-2035/",
+      "unit": "MW",
+      "node_id": "off-ai-clusters",
+      "as_of": "2025-05-22",
+      "source": "https://openai.com/index/introducing-stargate-uae/",
       "visibility": "public"
     },
     {
-      "metric": "masdar_rtc_solar_capacity",
-      "label": "Abu Dhabi RTC solar PV",
-      "group": "UAE gigascale solar-plus-BESS buildout",
-      "value": 5.2,
+      "metric": "uae_us_ai_campus_capacity",
+      "label": "UAE-US AI Campus full masterplan",
+      "group": "UAE AI compute buildout (MW)",
+      "value": 5000,
       "status": "actual",
-      "unit": "GW",
-      "node_id": "res-rtc-solar-bess",
-      "as_of": "2026-07-15",
-      "source": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project",
+      "unit": "MW",
+      "node_id": "res-ai-campus",
+      "as_of": "2026-12-15",
+      "source": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
       "visibility": "public"
     },
     {
-      "metric": "masdar_rtc_bess_capacity",
-      "label": "Abu Dhabi RTC BESS",
-      "group": "UAE gigascale solar-plus-BESS buildout",
-      "value": 19,
+      "metric": "uae_us_campus_phase1_mw",
+      "label": "UAE-US AI Campus Phase 1 commissioning",
+      "group": "UAE AI compute buildout (MW)",
+      "value": 200,
       "status": "actual",
-      "unit": "GWh",
-      "node_id": "res-rtc-solar-bess",
-      "as_of": "2026-07-15",
-      "source": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project",
+      "unit": "MW",
+      "node_id": "res-ai-campus",
+      "as_of": "2026-12-15",
+      "source": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_dc_live_it_load_mw",
+      "label": "UAE live data center IT load",
+      "group": "UAE data center IT load (MW)",
+      "value": 235.3,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-ai-campus",
+      "as_of": "2023-12-31",
+      "source": "https://dcnnmagazine.com/data-centres/uaes-it-capacity-dominates-mena-data-centre-landscape/",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_dc_live_it_load_mw",
+      "label": "UAE live data center IT load",
+      "group": "UAE data center IT load (MW)",
+      "value": 376,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-ai-campus",
+      "as_of": "2025-12-31",
+      "source": "https://www.datacenterworldmiddleeast.com/article/middle-east-data-centers-the-gap-between-announced-gigawatts-and-the-ai-capacity-cios-can-actually-use/",
       "visibility": "public"
     },
     {
@@ -873,63 +1068,159 @@
       "visibility": "public"
     },
     {
-      "metric": "khazna_ajman_qaj1_mw",
-      "label": "Khazna Ajman QAJ1 AI facility",
-      "group": "UAE AI compute buildout (MW)",
-      "value": 100,
+      "metric": "masdar_rtc_bess_capacity",
+      "label": "Abu Dhabi RTC BESS",
+      "group": "UAE gigascale solar-plus-BESS buildout",
+      "value": 19,
       "status": "actual",
-      "unit": "MW",
-      "node_id": "unit-khazna",
-      "as_of": "2026-12-15",
-      "source": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
+      "unit": "GWh",
+      "node_id": "res-rtc-solar-bess",
+      "as_of": "2026-07-15",
+      "source": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project",
       "visibility": "public"
     },
     {
-      "metric": "uae_us_campus_phase1_mw",
-      "label": "UAE-US AI Campus Phase 1 commissioning",
-      "group": "UAE AI compute buildout (MW)",
-      "value": 200,
+      "metric": "masdar_rtc_solar_capacity",
+      "label": "Abu Dhabi RTC solar PV",
+      "group": "UAE gigascale solar-plus-BESS buildout",
+      "value": 5.2,
       "status": "actual",
-      "unit": "MW",
-      "node_id": "res-ai-campus",
-      "as_of": "2026-12-15",
-      "source": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
+      "unit": "GW",
+      "node_id": "res-rtc-solar-bess",
+      "as_of": "2026-07-15",
+      "source": "https://masdar.ae/en/news/newsroom/masdar-reaches-financial-close-world-first-gigascale-clean-energy-project",
       "visibility": "public"
     },
     {
-      "metric": "stargate_uae_cluster_mw",
-      "label": "Stargate UAE planned cluster",
-      "group": "UAE AI compute buildout (MW)",
-      "value": 1000,
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 0.133,
       "status": "actual",
-      "unit": "MW",
-      "node_id": "off-ai-clusters",
-      "as_of": "2025-05-22",
-      "source": "https://openai.com/index/introducing-stargate-uae/",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2015-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
       "visibility": "public"
     },
     {
-      "metric": "uae_us_ai_campus_capacity",
-      "label": "UAE-US AI Campus full masterplan",
-      "group": "UAE AI compute buildout (MW)",
-      "value": 5000,
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 0.154,
       "status": "actual",
-      "unit": "MW",
-      "node_id": "res-ai-campus",
-      "as_of": "2026-12-15",
-      "source": "https://khaznadatacenters.com/press-release/g42-completes-major-construction-milestone-at-uae-us-ai-campus/",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2016-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
       "visibility": "public"
     },
     {
-      "metric": "microsoft_uae_investment",
-      "label": "Microsoft UAE AI & cloud investment",
-      "group": "Sovereign & hyperscaler capital (billion USD)",
-      "value": 15.2,
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 0.189,
       "status": "actual",
-      "unit": "billion USD",
-      "node_id": "off-sovereign-cloud",
-      "as_of": "2025-11-05",
-      "source": "https://techinformed.com/microsoft-g42-announce-200-megawatt-uae-data-center-expansion/",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2017-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 0.589,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2018-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 1.804,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2019-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 2.552,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2020-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 2.553,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2021-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 3.663,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2022-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 5.671,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2023-12-31",
+      "source": "https://en.wikipedia.org/wiki/Solar_power_by_country",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 6.498,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2024-12-31",
+      "source": "https://solarbytes.info/emea-bytes/irena-reports-uae-renewable-growth-7-9-gw-2025-solar-additions-11713618",
+      "visibility": "public"
+    },
+    {
+      "metric": "uae_solar_pv_capacity_gw",
+      "label": "UAE installed solar PV capacity",
+      "group": "UAE installed solar PV capacity (GW)",
+      "value": 6.716,
+      "status": "actual",
+      "unit": "GW",
+      "node_id": "unit-masdar-rtc",
+      "as_of": "2025-12-31",
+      "source": "https://solarbytes.info/emea-bytes/irena-reports-uae-renewable-growth-7-9-gw-2025-solar-additions-11713618",
       "visibility": "public"
     }
   ],
@@ -3063,7 +3354,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:31:33.117Z",
+  "built_at": "2026-12-26T13:18:37.804Z",
   "implications": [
     {
       "id": "imp-al-dhafra-solar-green-bond",
@@ -3098,6 +3389,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "36-agency emergency exercises reinforce physical and operational resilience at Barakah, protecting the 25% national baseload share that underpins UAE AI power security.",
+      "belief_delta": "Reinforces operational credibility of the 5.6 GW Barakah fleet as a hardened, 36-agency-tested baseload anchor for multi-GW AI compute.",
       "changes": [
         {
           "node_id": "ply-fanr",
@@ -3120,6 +3412,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Securing six additional KEPCO fuel cycles de-risks Barakah's 40 TWh/year zero-carbon baseload supply through the 2030s, complementing solar-plus-BESS.",
+      "belief_delta": "Locks in Barakah's 40 TWh/year zero-carbon nuclear baseload through the 2030s, removing fuel-supply uncertainty from Abu Dhabi's AI power stack.",
       "changes": [
         {
           "node_id": "res-barakah-plant",
@@ -3184,6 +3477,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Beating Dubai's 2030 clean energy target four years early confirms that UAE utility execution is running ahead of schedule, supporting rapid data center decarbonization.",
+      "belief_delta": "Confirms UAE clean-power execution is beating its own schedule—Dubai hit its 2030 clean energy share four years early, raising the 2030 target to 39.8%.",
       "changes": [
         {
           "node_id": "ctx-energy-2050",
@@ -3206,6 +3500,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Replicating Abu Dhabi's gigascale solar-plus-BESS model in Dubai (3.2 GW solar + 9.6 GWh BESS) creates a multi-emirate clean power corridor for UAE AI compute.",
+      "belief_delta": "Extends Abu Dhabi's gigascale solar-plus-storage playbook to Dubai (3.2 GW solar + 9.6 GWh BESS), creating a dual-emirate clean power corridor.",
       "changes": [
         {
           "node_id": "unit-masdar-rtc",
@@ -3227,6 +3522,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A global-low 2.485 US cents/kWh solar-plus-storage tariff gives UAE AI campuses a structural electricity cost advantage over congested U.S. and European grids.",
+      "belief_delta": "Resets the global benchmark for dispatchable clean AI power—2.485 US cents/kWh for 6-hour solar-plus-BESS widens the UAE's cost edge over congested US and EU grids.",
       "changes": [
         {
           "node_id": "off-rtc-baseload",
@@ -3332,6 +3628,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Raising Abu Dhabi's 2035 targets to >35 GW solar and 15 GW BESS aligns long-term grid procurement directly with multi-gigawatt AI compute growth.",
+      "belief_delta": "Captures how AI load growth forced EWEC to nearly double its solar plan in two years—from 18 GW in 2024 to >35 GW solar and 15 GW BESS by 2035.",
       "changes": [
         {
           "node_id": "pro-power-procure",
@@ -3440,6 +3737,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Moving the first 200 MW of the 5 GW UAE-US AI Campus into live electrical and liquid-cooling commissioning proves Abu Dhabi's fast design-to-build delivery cadence.",
+      "belief_delta": "Proves sovereign permitting and design-to-build speed in Abu Dhabi can take a 200 MW liquid-cooled AI campus from launch to live commissioning in roughly 18 months.",
       "changes": [
         {
           "node_id": "pro-campus-delivery",
@@ -3502,6 +3800,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Completing the first 200 MW buildings on schedule validates Khazna's design-to-build velocity and de-risks the initial Stargate UAE commissioning window.",
+      "belief_delta": "Moves the 5 GW UAE-US AI Campus from headline ambition to physical delivery, with the first 200 MW buildings completed on schedule for commissioning.",
       "changes": [
         {
           "node_id": "pro-campus-delivery",
@@ -3524,6 +3823,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "AED 4.9 billion in new bank facilities—including the UAE's first single-asset data center project finance—creates a scalable funding template for Khazna's multi-GW pipeline.",
+      "belief_delta": "Establishes the UAE's first single-asset data center project-finance template (AED 4.9B total), shifting Khazna's multi-GW expansion from sovereign balance-sheet funding to scalable bank debt.",
       "changes": [
         {
           "node_id": "unit-khazna",
@@ -3631,6 +3931,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Acquiring Aligned's 6.4 GW+ U.S./LatAm portfolio gives Abu Dhabi's MGX direct ownership of Northern Virginia capacity and patented water-saving cooling IP, reinforcing U.S.-UAE reciprocal investment commitments.",
+      "belief_delta": "Upgrades UAE reciprocal US investment from pledges to direct ownership of 6.4 GW+ of US/LatAm data center capacity and water-saving cooling IP.",
       "changes": [
         {
           "node_id": "unit-g42-mgx",
@@ -3737,6 +4038,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Closing $2.11B debt for 2.6 GW Taweelah C adds critical spinning reserve and inertia to keep Abu Dhabi's transmission grid stable during rapid solar and AI load ramps.",
+      "belief_delta": "Shows Abu Dhabi is pairing gigascale solar-plus-BESS with $2.11B of financed 2.6 GW CCGT inertia to prevent grid-stability faults during rapid AI load ramps.",
       "changes": [
         {
           "node_id": "res-grid-transmission",
@@ -3758,6 +4060,7 @@
       ],
       "direction": "threat",
       "impact_summary": "While Country Group A:5 removes per-shipment licensing bottlenecks for G42 and Core42, the 270-day corporate governance clause creates a hard April 2027 compliance cliff.",
+      "belief_delta": "Transforms UAE GPU access from a per-shipment licensing bottleneck into a high-trust A:5 regime—while introducing a hard April 2027 270-day governance checkpoint.",
       "changes": [
         {
           "node_id": "pro-chip-compliance",
@@ -3776,7 +4079,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:uae-ai-compute",
-    "checked_at": "2026-12-25T23:31:33.067Z",
+    "checked_at": "2026-12-26T13:18:37.718Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -3823,8 +4126,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "barakah_nuclear_capacity",
-        "message": "Measure 'Barakah commercial nuclear capacity' (barakah_nuclear_capacity) is stale (> 14 days since 2026-12-08)."
+        "entity_id": "ewec_bess_target_gw",
+        "message": "Measure 'EWEC 2035 BESS target' (ewec_bess_target_gw) is stale (> 14 days since 2026-09-24)."
       },
       {
         "kind": "stale_measure",
@@ -3835,20 +4138,20 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "ewec_bess_target_gw",
-        "message": "Measure 'EWEC 2035 BESS target' (ewec_bess_target_gw) is stale (> 14 days since 2026-09-24)."
+        "entity_id": "barakah_nuclear_capacity",
+        "message": "Measure 'Barakah commercial nuclear capacity' (barakah_nuclear_capacity) is stale (> 14 days since 2026-12-08)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "masdar_rtc_solar_capacity",
-        "message": "Measure 'Abu Dhabi RTC solar PV' (masdar_rtc_solar_capacity) is stale (> 14 days since 2026-07-15)."
+        "entity_id": "barakah_nuclear_generation_twh",
+        "message": "Measure 'Barakah annual nuclear electricity generation' (barakah_nuclear_generation_twh) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "masdar_rtc_bess_capacity",
-        "message": "Measure 'Abu Dhabi RTC BESS' (masdar_rtc_bess_capacity) is stale (> 14 days since 2026-07-15)."
+        "entity_id": "microsoft_uae_investment",
+        "message": "Measure 'Microsoft UAE AI & cloud investment' (microsoft_uae_investment) is stale (> 14 days since 2025-11-05)."
       },
       {
         "kind": "stale_measure",
@@ -3859,8 +4162,26 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "microsoft_uae_investment",
-        "message": "Measure 'Microsoft UAE AI & cloud investment' (microsoft_uae_investment) is stale (> 14 days since 2025-11-05)."
+        "entity_id": "uae_dc_live_it_load_mw",
+        "message": "Measure 'UAE live data center IT load' (uae_dc_live_it_load_mw) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "masdar_rtc_bess_capacity",
+        "message": "Measure 'Abu Dhabi RTC BESS' (masdar_rtc_bess_capacity) is stale (> 14 days since 2026-07-15)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "masdar_rtc_solar_capacity",
+        "message": "Measure 'Abu Dhabi RTC solar PV' (masdar_rtc_solar_capacity) is stale (> 14 days since 2026-07-15)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "uae_solar_pv_capacity_gw",
+        "message": "Measure 'UAE installed solar PV capacity' (uae_solar_pv_capacity_gw) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -4084,6 +4405,18 @@
             "url": "https://www.tdworld.com/grid-innovations/smart-grid/article/20955955/the-future-is-now",
             "title": "The Future Is Now"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Self-Healing System Technology",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
         }
       ]
     },
@@ -4548,6 +4881,68 @@
             "title": "Pumped-storage hydroelectricity"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
+        }
       ]
     },
     "tech:long-duration-energy-storage-b0e96182-a84e-444c-9487-a4b5b8c0182a": {
@@ -4603,6 +4998,68 @@
             "title": "Pumped-storage hydroelectricity"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
+        }
       ]
     },
     "tech:containerized-solar-mini-grid-systems-f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a": {
@@ -4647,6 +5104,28 @@
             "url": "http://www.pv-magazine.com/2017/10/26/redavia-completes-solar-minigrids-in-tanzania/",
             "title": "Redavia completes solar minigrids in Tanzania"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2012,
+          "statement": "Village-scale DC grids provide power for lighting and cell phones.",
+          "verdict": null,
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2012-001"
+        },
+        {
+          "year": 2012,
+          "statement": "Solar microgrids expand to another 40 Indian villages in 2012 (Mera Gao).",
+          "verdict": "hit",
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2012-001"
         }
       ]
     },
@@ -5093,6 +5572,113 @@
         }
       ]
     },
+    "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980": {
+      "level": 8,
+      "explainer": "hyperscale-ai-data-center-infrastructure",
+      "explainer_text": {
+        "headline": "Tens of thousands of GPUs train a frontier model in unison, linked by ultra-low-latency networks.",
+        "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
+      },
+      "description": [
+        "The AI infrastructure buildout represents the largest capital expenditure program in technology history. Microsoft, Google, Amazon, and Meta are each investing $50-80 billion annually in data center construction, primarily for AI training and inference. Individual campuses are reaching gigawatt-scale power consumption, equivalent to small cities. Novel cooling technologies, such as liquid and immersion cooling, are essential to manage the heat density generated by AI accelerators.",
+        "This massive investment in physical infrastructure creates a significant moat for US AI leadership. Training frontier models necessitates clusters of tens of thousands of GPUs operating in unison, interconnected by ultra-low-latency networks. The sheer engineering complexity involved in constructing and operating these facilities at scale acts as a substantial competitive barrier. The industry's pivot towards inference infrastructure in 2026 is also driving demand for distributed, modular 'micro-data centers' positioned closer to end users.",
+        "The immense energy demands of AI data centers are actively reshaping US energy policy. Hyperscalers are securing power purchase agreements with diverse sources, including nuclear, geothermal, and gas plants equipped with carbon capture systems. However, some data center projects are experiencing grid connection delays of 5-7 years due to insufficient transmission infrastructure. This energy constraint is emerging as a potential limiting factor for AI scaling, possibly preceding computing limitations."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "2013",
+          "event": "Stanford and NVIDIA researchers build a lab cluster of 16 GPU servers linked by InfiniBand and MPI. It trains neural networks with over 11 billion parameters, which shows that a GPU cluster on a low-latency interconnect can do large-scale AI training.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hgpu.org/?p=9617",
+            "title": "Deep learning with COTS HPC systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-05-19",
+          "event": "Microsoft unveils an Azure AI supercomputer with 10,000 GPUs and 285,000 CPU cores, built with and for OpenAI to train its large models.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.microsoft.com/source/features/innovation/openai-azure-supercomputer/",
+            "title": "Microsoft announces new supercomputer, lays out vision for future AI work"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        },
+        {
+          "year": 2025,
+          "statement": "Data centers play a key role in the development and training of AI language models, as they provide the massive amounts of electricity, storage, and cloud computing power needed to support their operations.",
+          "verdict": null,
+          "about": {
+            "title": "Data Center Cities",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-452"
+        },
+        {
+          "year": 2025,
+          "statement": "Google parent Alphabet, Amazon, Meta, and Microsoft are each projected to spend $70 billion to more than $100 billion on AI-related capital expenditures in 2025",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscaler AI capital expenditure",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-004"
+        },
+        {
+          "year": 2025,
+          "statement": "McKinsey analysis suggests that, in a midrange scenario, demand for AI-ready data center capacity will rise at an average rate of 33 percent a year between 2023 and 2030.",
+          "verdict": null,
+          "about": {
+            "title": "AI data center capacity demand",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-006"
+        },
+        {
+          "year": 2025,
+          "statement": "This means that about 70 percent of total demand for data center capacity will be for data centers equipped to host workloads from AI systems by 2030.",
+          "verdict": null,
+          "about": {
+            "title": "AI share of data center demand",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-007"
+        },
+        {
+          "year": 2026,
+          "statement": "US data centers running AI workloads alone are projected to consume as much electricity by 2030 as California does today.",
+          "verdict": null,
+          "about": {
+            "title": "AI data center electricity use",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2026-017"
+        },
+        {
+          "year": 2026,
+          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscale AI data centers",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
+        }
+      ]
+    },
     "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
       "level": 9,
       "explainer": "hyperscale-data-center-corridor",
@@ -5135,6 +5721,18 @@
             "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
             "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
         }
       ]
     },
@@ -5267,6 +5865,68 @@
             "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity",
             "title": "Pumped-storage hydroelectricity"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
         }
       ]
     },
@@ -5558,6 +6218,54 @@
         }
       ]
     },
+    "tech:apr-1400-nuclear-reactor-exports-804116ae-8a95-4b40-a3c8-798963ebfa1a": {
+      "level": 9,
+      "explainer": "apr-1400-nuclear-reactor-exports",
+      "explainer_text": {
+        "headline": "Four units running in the UAE show that Korea can deliver its APR-1400 reactor abroad.",
+        "caption": "In June 2025, its designer KHNP secured a contract to build a new reactor at Dukovany in the Czech Republic."
+      },
+      "description": [
+        "The APR-1400 is a 1,400 MWe pressurized water reactor designed by Korea Hydro & Nuclear Power (KHNP). As of September 2024, four APR-1400 units are operational at the UAE's Barakah plant, with a total capacity of 5.6 GW. The construction of these four units was completed in approximately a decade, demonstrating KHNP's capability in delivering large-scale nuclear projects.",
+        "South Korea's standing as a major nuclear exporter is solidified by these achievements. The successful operation of the Barakah plant represents the tangible export capacity delivered abroad by September 2024. Furthermore, in June 2025, KHNP secured a significant contract to build a new reactor at the Dukovany site in the Czech Republic, having been selected over EDF of France.",
+        "These two key export results—the operational Barakah units and the Czech Republic contract—underscore Korea's established position in the global nuclear market as of mid-2025. The APR-1400's proven deployment and recent export success highlight its commercial viability and international competitiveness."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1992",
+          "event": "Design of the Korean Next Generation Reactor (KNGR, later APR-1400) began.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/APR-1400",
+            "title": "APR-1400"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-05",
+          "event": "The Korean Institute of Nuclear Safety certified the APR1400 standard design.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/APR-1400",
+            "title": "APR-1400"
+          }
+        }
+      ]
+    },
+    "tech:masdar-clean-energy-company-0508430b-3b28-4465-8e55-388d0cc37700": {
+      "level": 9,
+      "explainer": "masdar-clean-energy-company",
+      "explainer_text": {
+        "headline": "Green hydrogen puts renewable power into a fuel by splitting water.",
+        "caption": "For Masdar it is an emerging line of work, beside the solar, wind and waste-to-energy projects it develops and operates."
+      },
+      "description": [
+        "Masdar, a major clean energy company jointly owned by UAE sovereign investors Mubadala, ADNOC, and ADQ, has established itself as a significant global player in renewable energy. With a substantial allocation of AED 600 billion ($163 billion) for renewable energy investments through 2050, the company actively develops and operates projects spanning solar, wind, waste-to-energy, and emerging green hydrogen initiatives across multiple continents.",
+        "The company's growth from its 2006 origins highlights the strategic alignment of capital and political will in the Gulf region to build substantial clean energy institutions. Masdar's engagement in green hydrogen, including partnerships with European entities, signals a strategic move towards next-generation clean fuels. This dual approach, with ADNOC continuing oil production while Masdar expands renewables, allows the UAE to navigate the energy transition from multiple fronts, hedging against the pace of global decarbonization.",
+        "Masdar's extensive operational portfolio and significant financial commitments solidify its position as a commercially deployed renewable energy entity. Its strategic importance lies in its ability to leverage national resources for global energy transition participation, ensuring economic benefit regardless of the speed of fossil fuel phase-out."
+      ]
+    },
     "tech:barakah-nuclear-power-plant-392991d7-0e5c-4fba-b3b4-d7170f04beb0": {
       "level": 9,
       "explainer": "barakah-nuclear-power-plant",
@@ -5623,162 +6331,7 @@
         }
       ]
     },
-    "tech:masdar-clean-energy-company-0508430b-3b28-4465-8e55-388d0cc37700": {
-      "level": 9,
-      "explainer": "masdar-clean-energy-company",
-      "explainer_text": {
-        "headline": "Green hydrogen puts renewable power into a fuel by splitting water.",
-        "caption": "For Masdar it is an emerging line of work, beside the solar, wind and waste-to-energy projects it develops and operates."
-      },
-      "description": [
-        "Masdar, a major clean energy company jointly owned by UAE sovereign investors Mubadala, ADNOC, and ADQ, has established itself as a significant global player in renewable energy. With a substantial allocation of AED 600 billion ($163 billion) for renewable energy investments through 2050, the company actively develops and operates projects spanning solar, wind, waste-to-energy, and emerging green hydrogen initiatives across multiple continents.",
-        "The company's growth from its 2006 origins highlights the strategic alignment of capital and political will in the Gulf region to build substantial clean energy institutions. Masdar's engagement in green hydrogen, including partnerships with European entities, signals a strategic move towards next-generation clean fuels. This dual approach, with ADNOC continuing oil production while Masdar expands renewables, allows the UAE to navigate the energy transition from multiple fronts, hedging against the pace of global decarbonization.",
-        "Masdar's extensive operational portfolio and significant financial commitments solidify its position as a commercially deployed renewable energy entity. Its strategic importance lies in its ability to leverage national resources for global energy transition participation, ensuring economic benefit regardless of the speed of fossil fuel phase-out."
-      ]
-    },
-    "tech:apr-1400-nuclear-reactor-exports-804116ae-8a95-4b40-a3c8-798963ebfa1a": {
-      "level": 9,
-      "explainer": "apr-1400-nuclear-reactor-exports",
-      "explainer_text": {
-        "headline": "Four units running in the UAE show that Korea can deliver its APR-1400 reactor abroad.",
-        "caption": "In June 2025, its designer KHNP secured a contract to build a new reactor at Dukovany in the Czech Republic."
-      },
-      "description": [
-        "The APR-1400 is a 1,400 MWe pressurized water reactor designed by Korea Hydro & Nuclear Power (KHNP). As of September 2024, four APR-1400 units are operational at the UAE's Barakah plant, with a total capacity of 5.6 GW. The construction of these four units was completed in approximately a decade, demonstrating KHNP's capability in delivering large-scale nuclear projects.",
-        "South Korea's standing as a major nuclear exporter is solidified by these achievements. The successful operation of the Barakah plant represents the tangible export capacity delivered abroad by September 2024. Furthermore, in June 2025, KHNP secured a significant contract to build a new reactor at the Dukovany site in the Czech Republic, having been selected over EDF of France.",
-        "These two key export results—the operational Barakah units and the Czech Republic contract—underscore Korea's established position in the global nuclear market as of mid-2025. The APR-1400's proven deployment and recent export success highlight its commercial viability and international competitiveness."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1992",
-          "event": "Design of the Korean Next Generation Reactor (KNGR, later APR-1400) began.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/APR-1400",
-            "title": "APR-1400"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-05",
-          "event": "The Korean Institute of Nuclear Safety certified the APR1400 standard design.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/APR-1400",
-            "title": "APR-1400"
-          }
-        }
-      ]
-    },
-    "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980": {
-      "level": 8,
-      "explainer": "hyperscale-ai-data-center-infrastructure",
-      "explainer_text": {
-        "headline": "Tens of thousands of GPUs train a frontier model in unison, linked by ultra-low-latency networks.",
-        "caption": "The dense heat makes technologies such as liquid cooling essential, and a single campus can reach gigawatt-scale power use, like a small city."
-      },
-      "description": [
-        "The AI infrastructure buildout represents the largest capital expenditure program in technology history. Microsoft, Google, Amazon, and Meta are each investing $50-80 billion annually in data center construction, primarily for AI training and inference. Individual campuses are reaching gigawatt-scale power consumption, equivalent to small cities. Novel cooling technologies, such as liquid and immersion cooling, are essential to manage the heat density generated by AI accelerators.",
-        "This massive investment in physical infrastructure creates a significant moat for US AI leadership. Training frontier models necessitates clusters of tens of thousands of GPUs operating in unison, interconnected by ultra-low-latency networks. The sheer engineering complexity involved in constructing and operating these facilities at scale acts as a substantial competitive barrier. The industry's pivot towards inference infrastructure in 2026 is also driving demand for distributed, modular 'micro-data centers' positioned closer to end users.",
-        "The immense energy demands of AI data centers are actively reshaping US energy policy. Hyperscalers are securing power purchase agreements with diverse sources, including nuclear, geothermal, and gas plants equipped with carbon capture systems. However, some data center projects are experiencing grid connection delays of 5-7 years due to insufficient transmission infrastructure. This energy constraint is emerging as a potential limiting factor for AI scaling, possibly preceding computing limitations."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "2013",
-          "event": "Stanford and NVIDIA researchers build a lab cluster of 16 GPU servers linked by InfiniBand and MPI. It trains neural networks with over 11 billion parameters, which shows that a GPU cluster on a low-latency interconnect can do large-scale AI training.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://hgpu.org/?p=9617",
-            "title": "Deep learning with COTS HPC systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-05-19",
-          "event": "Microsoft unveils an Azure AI supercomputer with 10,000 GPUs and 285,000 CPU cores, built with and for OpenAI to train its large models.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.microsoft.com/source/features/innovation/openai-azure-supercomputer/",
-            "title": "Microsoft announces new supercomputer, lays out vision for future AI work"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
-          "verdict": null,
-          "about": {
-            "title": "National AI compute infrastructure (AI hypercenters)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
-        },
-        {
-          "year": 2025,
-          "statement": "Data centers play a key role in the development and training of AI language models, as they provide the massive amounts of electricity, storage, and cloud computing power needed to support their operations.",
-          "verdict": null,
-          "about": {
-            "title": "Data Center Cities",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-452"
-        },
-        {
-          "year": 2025,
-          "statement": "Google parent Alphabet, Amazon, Meta, and Microsoft are each projected to spend $70 billion to more than $100 billion on AI-related capital expenditures in 2025",
-          "verdict": null,
-          "about": {
-            "title": "Hyperscaler AI capital expenditure",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-004"
-        },
-        {
-          "year": 2025,
-          "statement": "McKinsey analysis suggests that, in a midrange scenario, demand for AI-ready data center capacity will rise at an average rate of 33 percent a year between 2023 and 2030.",
-          "verdict": null,
-          "about": {
-            "title": "AI data center capacity demand",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-006"
-        },
-        {
-          "year": 2025,
-          "statement": "This means that about 70 percent of total demand for data center capacity will be for data centers equipped to host workloads from AI systems by 2030.",
-          "verdict": null,
-          "about": {
-            "title": "AI share of data center demand",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2025-007"
-        },
-        {
-          "year": 2026,
-          "statement": "US data centers running AI workloads alone are projected to consume as much electricity by 2030 as California does today.",
-          "verdict": null,
-          "about": {
-            "title": "AI data center electricity use",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2026-017"
-        },
-        {
-          "year": 2026,
-          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
-          "verdict": null,
-          "about": {
-            "title": "Hyperscale AI data centers",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
-        }
-      ]
-    },
-    "tech:small-modular-nuclear-reactors-smrs-00fc592d-765c-4899-b1f9-a9a28a20dbd7": {
+    "tech:small-modular-nuclear-reactors-ad192de9-80c2-459b-8c77-d5f669c7f291": {
       "level": 8,
       "explainer": "small-modular-reactors",
       "explainer_text": {
@@ -5915,7 +6468,7 @@
         }
       ]
     },
-    "tech:small-modular-nuclear-reactors-ad192de9-80c2-459b-8c77-d5f669c7f291": {
+    "tech:small-modular-nuclear-reactors-smrs-00fc592d-765c-4899-b1f9-a9a28a20dbd7": {
       "level": 8,
       "explainer": "small-modular-reactors",
       "explainer_text": {
@@ -6189,5 +6742,36 @@
         }
       ]
     }
-  }
+  },
+  "compare_family": "Grids and compute",
+  "compare_peers": [
+    {
+      "slug": "netherlands-tennet",
+      "name": "TenneT",
+      "country": "Netherlands",
+      "href": "/compare/uae-ai-compute/netherlands-tennet",
+      "brief_href": "/compare/uae-ai-compute/netherlands-tennet/brief"
+    },
+    {
+      "slug": "netherlands-datacenter",
+      "name": "Microsoft Middenmeer Data Center",
+      "country": "Netherlands",
+      "href": "/compare/uae-ai-compute/netherlands-datacenter",
+      "brief_href": "/compare/uae-ai-compute/netherlands-datacenter/brief"
+    },
+    {
+      "slug": "germany-frankfurt-dc",
+      "name": "Frankfurt FLAP-D Data Center & Grid",
+      "country": "Germany",
+      "href": "/compare/uae-ai-compute/germany-frankfurt-dc",
+      "brief_href": "/compare/uae-ai-compute/germany-frankfurt-dc/brief"
+    },
+    {
+      "slug": "us-pjm-datacenter",
+      "name": "Northern Virginia / PJM Data Center Alley & Grid",
+      "country": "United States",
+      "href": "/compare/uae-ai-compute/us-pjm-datacenter",
+      "brief_href": "/compare/uae-ai-compute/us-pjm-datacenter/brief"
+    }
+  ]
 }
