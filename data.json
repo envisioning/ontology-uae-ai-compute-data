@@ -6218,41 +6218,6 @@
         }
       ]
     },
-    "tech:apr-1400-nuclear-reactor-exports-804116ae-8a95-4b40-a3c8-798963ebfa1a": {
-      "level": 9,
-      "explainer": "apr-1400-nuclear-reactor-exports",
-      "explainer_text": {
-        "headline": "Four units running in the UAE show that Korea can deliver its APR-1400 reactor abroad.",
-        "caption": "In June 2025, its designer KHNP secured a contract to build a new reactor at Dukovany in the Czech Republic."
-      },
-      "description": [
-        "The APR-1400 is a 1,400 MWe pressurized water reactor designed by Korea Hydro & Nuclear Power (KHNP). As of September 2024, four APR-1400 units are operational at the UAE's Barakah plant, with a total capacity of 5.6 GW. The construction of these four units was completed in approximately a decade, demonstrating KHNP's capability in delivering large-scale nuclear projects.",
-        "South Korea's standing as a major nuclear exporter is solidified by these achievements. The successful operation of the Barakah plant represents the tangible export capacity delivered abroad by September 2024. Furthermore, in June 2025, KHNP secured a significant contract to build a new reactor at the Dukovany site in the Czech Republic, having been selected over EDF of France.",
-        "These two key export results—the operational Barakah units and the Czech Republic contract—underscore Korea's established position in the global nuclear market as of mid-2025. The APR-1400's proven deployment and recent export success highlight its commercial viability and international competitiveness."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1992",
-          "event": "Design of the Korean Next Generation Reactor (KNGR, later APR-1400) began.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/APR-1400",
-            "title": "APR-1400"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-05",
-          "event": "The Korean Institute of Nuclear Safety certified the APR1400 standard design.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/APR-1400",
-            "title": "APR-1400"
-          }
-        }
-      ]
-    },
     "tech:masdar-clean-energy-company-0508430b-3b28-4465-8e55-388d0cc37700": {
       "level": 9,
       "explainer": "masdar-clean-energy-company",
@@ -6332,6 +6297,143 @@
       ]
     },
     "tech:small-modular-nuclear-reactors-ad192de9-80c2-459b-8c77-d5f669c7f291": {
+      "level": 8,
+      "explainer": "small-modular-reactors",
+      "explainer_text": {
+        "headline": "A factory-built reactor module splits atoms on site and turns the heat into electricity.",
+        "caption": "Because the reactor comes in modules, a site can add capacity step by step as demand grows."
+      },
+      "description": [
+        "Small modular reactors (SMRs) generate roughly 50-300 MW of electric power per unit. They are typically under 300 MW electrical output, far below conventional plants above 1,000 MW. SMR modules are factory-built, transported to site and assembled there, and installed singly or in clusters to scale capacity incrementally. The core relies on proven light-water reactor designs, though many advanced concepts use passive safety. Most light-water SMRs refuel on cycles of about 1-2 years, and only some microreactor designs claim multi-year or decade-long cores. Advanced concepts differ from this base: Kairos Power broke ground on Hermes, a fluoride salt-cooled demonstration reactor in Tennessee, and began construction using molten salt coolant.",
+        "SMRs can serve remote and Northern communities and mines now dependent on diesel, and provide process heat and hydrogen production. Hyperscalers including Google, Microsoft and Amazon have signed agreements or expressed interest in nuclear power for data centers, as of 2026. The NRC's Part 53 framework provides technology-inclusive licensing for advanced reactors, as of March 2026. In Europe, the European Commission's SMR strategy aims to deliver the first European SMRs by the early 2030s.",
+        "NuScale was the first SMR to receive NRC design certification, for its VOYGR design. Several countries have SMR programs beyond the conceptual stage, with early deployments under way, but SMRs remain unproven at commercial scale as of June 2026. Canada has a comprehensive SMR Action Plan and significant federal investment, and is on track to be the first G7 country with an operational SMR. Ontario Power Generation is pursuing grid-scale SMR deployment at Darlington, working within a C$20.9 billion project envelope, and targets grid connection of Darlington Unit 1 by the end of 2030. The NRC moved the Hermes 1 deadline to 30 April 2029. On 25 August 2026, Westinghouse announced zero-power criticality testing of the eVinci test reactor at NCERC in Nevada, and no eVinci test in the INL DOME is scheduled because Radiant is first in line."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1939-02-11",
+          "event": "Lise Meitner and Otto Frisch published the theoretical explanation of uranium fission, the physical principle on which every fission reactor rests.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Nuclear_fission",
+            "title": "Nuclear fission"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2000",
+          "event": "DOE's Nuclear Energy Research Initiative funds INEEL, Oregon State University and Nexant to design the Multi-Application Small Light Water Reactor (MASLWR), the seed of NuScale's SMR.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.energy.gov/ne/articles/story-behind-americas-first-potential-small-modular-reactor",
+            "title": "The Story Behind America's First Potential Small Modular Reactor"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2003",
+          "event": "Oregon State University runs the first test of its electrically heated, scaled integral small light-water reactor facility, showing a small containment coupled to the reactor vessel removing heat passively.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://engineering.oregonstate.edu/engineering-out-loud/season-4/partners-nuclear-power",
+            "title": "Partners in nuclear power"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2014-02",
+          "event": "NuScale completes testing of a first-of-a-kind helical coil steam generator at SIET in Piacenza over the expected range of reactor operating conditions, with an NRC QA inspection finding no issues.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://world-nuclear-news.org/articles/helical-steam-generator-passes-test",
+            "title": "Helical steam generator passes test"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2018-11-02",
+          "event": "The first KLT-40S reactor on the floating power unit Akademik Lomonosov reaches minimum controlled power at Murmansk, the first startup of a purpose-built SMR power plant.",
+          "confidence": "high",
+          "source": {
+            "url": "https://world-nuclear-news.org/articles/first-reactor-on-russia-s-floating-plant-starts-up",
+            "title": "First reactor on Russia's floating plant starts up"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-12-19",
+          "event": "Akademik Lomonosov is connected to the Chaun-Bilibino grid at Pevek and generates electricity for the first time; Rosatom calls the plant a pilot project and working prototype.",
+          "confidence": "high",
+          "source": {
+            "url": "https://world-nuclear-news.org/articles/russia-connects-floating-plant-to-grid",
+            "title": "Russia connects floating plant to grid"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-05-22",
+          "event": "Rosenergoatom announces that the Akademik Lomonosov floating nuclear plant (2 x 35 MWe KLT-40S) begins commercial operation in Pevek.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.neimagazine.com/news/akademik-lomonosov-begins-commercial-operation-7938482/",
+            "title": "Akademik Lomonosov begins commercial operation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Micro-nuclear reactors are generally available around 2024",
+          "verdict": "miss",
+          "about": {
+            "title": "Micro-nuclear reactors",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-069"
+        },
+        {
+          "year": 2022,
+          "statement": "While there is still a way to go in reforming the regulatory frameworks for these types of reactors, SMRs and the broader nuclear industry are likely poised for growth in the year ahead.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Small modular nuclear reactors",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-033"
+        },
+        {
+          "year": 2023,
+          "statement": "Progressive small modular nuclear reactors will make energy more accessible and cleaner.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Small Modular Reactors",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-104"
+        },
+        {
+          "year": 2024,
+          "statement": "Early in 2023, the US Nuclear Regulatory Commission certified the first design for a small modular reactor capable of nuclear fission, meaning utilities can now select it when building a new power plant.",
+          "verdict": null,
+          "about": {
+            "title": "Small Modular Reactors",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-297"
+        },
+        {
+          "year": 2025,
+          "statement": "Small modular reactors (SMRs) are compact, factory-built nuclear reactors designed to provide flexible, scalable, and cost-effective clean energy.",
+          "verdict": null,
+          "about": {
+            "title": "Small Modular Reactors",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-327"
+        }
+      ]
+    },
+    "tech:small-modular-reactors-smrs-e2094b26-6bdd-4235-a5cc-d44695219c2c": {
       "level": 8,
       "explainer": "small-modular-reactors",
       "explainer_text": {
@@ -6605,140 +6707,38 @@
         }
       ]
     },
-    "tech:small-modular-reactors-smrs-e2094b26-6bdd-4235-a5cc-d44695219c2c": {
-      "level": 8,
-      "explainer": "small-modular-reactors",
+    "tech:apr-1400-nuclear-reactor-exports-804116ae-8a95-4b40-a3c8-798963ebfa1a": {
+      "level": 9,
+      "explainer": "apr-1400-nuclear-reactor-exports",
       "explainer_text": {
-        "headline": "A factory-built reactor module splits atoms on site and turns the heat into electricity.",
-        "caption": "Because the reactor comes in modules, a site can add capacity step by step as demand grows."
+        "headline": "Four units running in the UAE show that Korea can deliver its APR-1400 reactor abroad.",
+        "caption": "In June 2025, its designer KHNP secured a contract to build a new reactor at Dukovany in the Czech Republic."
       },
       "description": [
-        "Small modular reactors (SMRs) generate roughly 50-300 MW of electric power per unit. They are typically under 300 MW electrical output, far below conventional plants above 1,000 MW. SMR modules are factory-built, transported to site and assembled there, and installed singly or in clusters to scale capacity incrementally. The core relies on proven light-water reactor designs, though many advanced concepts use passive safety. Most light-water SMRs refuel on cycles of about 1-2 years, and only some microreactor designs claim multi-year or decade-long cores. Advanced concepts differ from this base: Kairos Power broke ground on Hermes, a fluoride salt-cooled demonstration reactor in Tennessee, and began construction using molten salt coolant.",
-        "SMRs can serve remote and Northern communities and mines now dependent on diesel, and provide process heat and hydrogen production. Hyperscalers including Google, Microsoft and Amazon have signed agreements or expressed interest in nuclear power for data centers, as of 2026. The NRC's Part 53 framework provides technology-inclusive licensing for advanced reactors, as of March 2026. In Europe, the European Commission's SMR strategy aims to deliver the first European SMRs by the early 2030s.",
-        "NuScale was the first SMR to receive NRC design certification, for its VOYGR design. Several countries have SMR programs beyond the conceptual stage, with early deployments under way, but SMRs remain unproven at commercial scale as of June 2026. Canada has a comprehensive SMR Action Plan and significant federal investment, and is on track to be the first G7 country with an operational SMR. Ontario Power Generation is pursuing grid-scale SMR deployment at Darlington, working within a C$20.9 billion project envelope, and targets grid connection of Darlington Unit 1 by the end of 2030. The NRC moved the Hermes 1 deadline to 30 April 2029. On 25 August 2026, Westinghouse announced zero-power criticality testing of the eVinci test reactor at NCERC in Nevada, and no eVinci test in the INL DOME is scheduled because Radiant is first in line."
+        "The APR-1400 is a 1,400 MWe pressurized water reactor designed by Korea Hydro & Nuclear Power (KHNP). As of September 2024, four APR-1400 units are operational at the UAE's Barakah plant, with a total capacity of 5.6 GW. The construction of these four units was completed in approximately a decade, demonstrating KHNP's capability in delivering large-scale nuclear projects.",
+        "South Korea's standing as a major nuclear exporter is solidified by these achievements. The successful operation of the Barakah plant represents the tangible export capacity delivered abroad by September 2024. Furthermore, in June 2025, KHNP secured a significant contract to build a new reactor at the Dukovany site in the Czech Republic, having been selected over EDF of France.",
+        "These two key export results—the operational Barakah units and the Czech Republic contract—underscore Korea's established position in the global nuclear market as of mid-2025. The APR-1400's proven deployment and recent export success highlight its commercial viability and international competitiveness."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1939-02-11",
-          "event": "Lise Meitner and Otto Frisch published the theoretical explanation of uranium fission, the physical principle on which every fission reactor rests.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Nuclear_fission",
-            "title": "Nuclear fission"
-          }
-        },
-        {
           "level": 2,
-          "reached_on": "2000",
-          "event": "DOE's Nuclear Energy Research Initiative funds INEEL, Oregon State University and Nexant to design the Multi-Application Small Light Water Reactor (MASLWR), the seed of NuScale's SMR.",
+          "reached_on": "1992",
+          "event": "Design of the Korean Next Generation Reactor (KNGR, later APR-1400) began.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.energy.gov/ne/articles/story-behind-americas-first-potential-small-modular-reactor",
-            "title": "The Story Behind America's First Potential Small Modular Reactor"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2003",
-          "event": "Oregon State University runs the first test of its electrically heated, scaled integral small light-water reactor facility, showing a small containment coupled to the reactor vessel removing heat passively.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://engineering.oregonstate.edu/engineering-out-loud/season-4/partners-nuclear-power",
-            "title": "Partners in nuclear power"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2014-02",
-          "event": "NuScale completes testing of a first-of-a-kind helical coil steam generator at SIET in Piacenza over the expected range of reactor operating conditions, with an NRC QA inspection finding no issues.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://world-nuclear-news.org/articles/helical-steam-generator-passes-test",
-            "title": "Helical steam generator passes test"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2018-11-02",
-          "event": "The first KLT-40S reactor on the floating power unit Akademik Lomonosov reaches minimum controlled power at Murmansk, the first startup of a purpose-built SMR power plant.",
-          "confidence": "high",
-          "source": {
-            "url": "https://world-nuclear-news.org/articles/first-reactor-on-russia-s-floating-plant-starts-up",
-            "title": "First reactor on Russia's floating plant starts up"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12-19",
-          "event": "Akademik Lomonosov is connected to the Chaun-Bilibino grid at Pevek and generates electricity for the first time; Rosatom calls the plant a pilot project and working prototype.",
-          "confidence": "high",
-          "source": {
-            "url": "https://world-nuclear-news.org/articles/russia-connects-floating-plant-to-grid",
-            "title": "Russia connects floating plant to grid"
+            "url": "https://en.wikipedia.org/wiki/APR-1400",
+            "title": "APR-1400"
           }
         },
         {
           "level": 8,
-          "reached_on": "2020-05-22",
-          "event": "Rosenergoatom announces that the Akademik Lomonosov floating nuclear plant (2 x 35 MWe KLT-40S) begins commercial operation in Pevek.",
-          "confidence": "high",
+          "reached_on": "2002-05",
+          "event": "The Korean Institute of Nuclear Safety certified the APR1400 standard design.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.neimagazine.com/news/akademik-lomonosov-begins-commercial-operation-7938482/",
-            "title": "Akademik Lomonosov begins commercial operation"
+            "url": "https://en.wikipedia.org/wiki/APR-1400",
+            "title": "APR-1400"
           }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Products and services using Micro-nuclear reactors are generally available around 2024",
-          "verdict": "miss",
-          "about": {
-            "title": "Micro-nuclear reactors",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-069"
-        },
-        {
-          "year": 2022,
-          "statement": "While there is still a way to go in reforming the regulatory frameworks for these types of reactors, SMRs and the broader nuclear industry are likely poised for growth in the year ahead.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Small modular nuclear reactors",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-033"
-        },
-        {
-          "year": 2023,
-          "statement": "Progressive small modular nuclear reactors will make energy more accessible and cleaner.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Small Modular Reactors",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-104"
-        },
-        {
-          "year": 2024,
-          "statement": "Early in 2023, the US Nuclear Regulatory Commission certified the first design for a small modular reactor capable of nuclear fission, meaning utilities can now select it when building a new power plant.",
-          "verdict": null,
-          "about": {
-            "title": "Small Modular Reactors",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-297"
-        },
-        {
-          "year": 2025,
-          "statement": "Small modular reactors (SMRs) are compact, factory-built nuclear reactors designed to provide flexible, scalable, and cost-effective clean energy.",
-          "verdict": null,
-          "about": {
-            "title": "Small Modular Reactors",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-327"
         }
       ]
     }
