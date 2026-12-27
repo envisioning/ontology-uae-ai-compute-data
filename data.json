@@ -5987,315 +5987,6 @@
         }
       ]
     },
-    "tech:virtual-power-plants-vpps-e3b0b93a-41eb-4283-9885-6c75e65330fc": {
-      "level": 9,
-      "explainer": "virtual-power-plants",
-      "explainer_text": {
-        "headline": "Software makes thousands of small energy devices answer the grid as one power source.",
-        "caption": "This can reduce the need for peaker plants, which are typically underused."
-      },
-      "description": [
-        "A virtual power plant (VPP) aggregates distributed energy resources, including solar, batteries, EV chargers and thermostats, into one controllable resource coordinated by software. A single VPP can aggregate thousands or even millions of assets. It responds to grid signals through cloud-based control and an internet connection to each distributed energy resource. Asset owners earn compensation for taking part, and they keep control of their comfort and needs.",
-        "A VPP can provide frequency regulation, voltage support and peak capacity. It absorbs excess renewable energy and releases it when generation drops. It also reduces reliance on gas and diesel peaker plants, which sit idle most of the year.",
-        "As of 2026, deployments manage portfolios from several megawatts to hundreds of megawatts. In Australia, several utilities enrolled tens of thousands of residential solar-plus-storage systems that provide frequency regulation and emergency reserves. On 25 June 2026, Sunrun, Tesla and Renew Home announced a framework for up to 16.8 GW of VPP capacity. Declining battery costs and growing EV adoption will expand VPP scale, and millions of EVs could provide gigawatts of flexible capacity."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2002",
-          "event": "Kirsten and Müller formally introduced the term 'Virtual Power Plant' in a German report, 'Virtuelles Kraftwerk', as aggregation of distributed generation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/19/4/1084",
-            "title": "AI-Driven Virtual Power Plants: A Comprehensive Review"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2002-08",
-          "event": "RWE started a field trial with 25 fuel cells in Essen and surroundings, listed among the first virtual power plant field tests in Germany.",
-          "confidence": "low",
-          "source": {
-            "url": "https://wissenschaft.de/artikel/schrumpfkur-fuer-stromer",
-            "title": "Schrumpfkur für Stromer"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-10-31",
-          "event": "Siemens and RWE Energy brought a pilot VPP online, linking nine Lister- und Lennekraftwerke hydro plants (about 8.6 MW), with RWE marketing the output on the EEX exchange.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://electricityforum.com/news/virtualgermanpowerplantgoesonline",
-            "title": "Virtual German power plant goes online"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-09",
-          "event": "Wood Mackenzie reported 37.5 GW of operating VPP capacity in North America, up 13.7% in a year, across about 1,940 deployments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.woodmac.com/press-releases/virtual-power-plant-capacity-expands-13.7-year-over-year-to-reach-37.5-gw/",
-            "title": "Virtual power plant capacity expands 13.7% year-over-year to reach 37.5 GW"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "A virtual power plant (VPP) is a network of decentralized energy resources—such as solar panels, home batteries, electric vehicles (EVs), and smart appliances—that collectively act as a single power plant.",
-          "verdict": null,
-          "about": {
-            "title": "Virtual Power Plants",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-347"
-        }
-      ]
-    },
-    "tech:solid-state-transformers-ssts-1e1d5190-934b-4725-8ea2-56940095109c": {
-      "level": 7,
-      "explainer": "solid-state-transformers",
-      "explainer_text": {
-        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
-        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
-      },
-      "description": [
-        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
-        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
-        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1968-04-16",
-          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US3517300A/en",
-            "title": "US3517300A - Power converter circuits having a high frequency link"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2002-04",
-          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
-          "confidence": "high",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
-            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011",
-          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2012-02",
-          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
-          "confidence": "high",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Controlling the flow of electricity to stabilize the grid",
-          "verdict": null,
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
-        },
-        {
-          "year": 2011,
-          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
-          "verdict": "partial",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
-        },
-        {
-          "year": 2011,
-          "statement": "A smart transformer that utilities can test is ready in five years.",
-          "verdict": "miss",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
-        }
-      ]
-    },
-    "tech:virtual-power-plants-vpp-1e5669f9-0827-4a41-bc74-af4473e7c4a6": {
-      "level": 9,
-      "explainer": "virtual-power-plants",
-      "explainer_text": {
-        "headline": "Software makes thousands of small energy devices answer the grid as one power source.",
-        "caption": "This can reduce the need for peaker plants, which are typically underused."
-      },
-      "description": [
-        "A virtual power plant (VPP) aggregates distributed energy resources, including solar, batteries, EV chargers and thermostats, into one controllable resource coordinated by software. A single VPP can aggregate thousands or even millions of assets. It responds to grid signals through cloud-based control and an internet connection to each distributed energy resource. Asset owners earn compensation for taking part, and they keep control of their comfort and needs.",
-        "A VPP can provide frequency regulation, voltage support and peak capacity. It absorbs excess renewable energy and releases it when generation drops. It also reduces reliance on gas and diesel peaker plants, which sit idle most of the year.",
-        "As of 2026, deployments manage portfolios from several megawatts to hundreds of megawatts. In Australia, several utilities enrolled tens of thousands of residential solar-plus-storage systems that provide frequency regulation and emergency reserves. On 25 June 2026, Sunrun, Tesla and Renew Home announced a framework for up to 16.8 GW of VPP capacity. Declining battery costs and growing EV adoption will expand VPP scale, and millions of EVs could provide gigawatts of flexible capacity."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2002",
-          "event": "Kirsten and Müller formally introduced the term 'Virtual Power Plant' in a German report, 'Virtuelles Kraftwerk', as aggregation of distributed generation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/19/4/1084",
-            "title": "AI-Driven Virtual Power Plants: A Comprehensive Review"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2002-08",
-          "event": "RWE started a field trial with 25 fuel cells in Essen and surroundings, listed among the first virtual power plant field tests in Germany.",
-          "confidence": "low",
-          "source": {
-            "url": "https://wissenschaft.de/artikel/schrumpfkur-fuer-stromer",
-            "title": "Schrumpfkur für Stromer"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-10-31",
-          "event": "Siemens and RWE Energy brought a pilot VPP online, linking nine Lister- und Lennekraftwerke hydro plants (about 8.6 MW), with RWE marketing the output on the EEX exchange.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://electricityforum.com/news/virtualgermanpowerplantgoesonline",
-            "title": "Virtual German power plant goes online"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-09",
-          "event": "Wood Mackenzie reported 37.5 GW of operating VPP capacity in North America, up 13.7% in a year, across about 1,940 deployments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.woodmac.com/press-releases/virtual-power-plant-capacity-expands-13.7-year-over-year-to-reach-37.5-gw/",
-            "title": "Virtual power plant capacity expands 13.7% year-over-year to reach 37.5 GW"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "A virtual power plant (VPP) is a network of decentralized energy resources—such as solar panels, home batteries, electric vehicles (EVs), and smart appliances—that collectively act as a single power plant.",
-          "verdict": null,
-          "about": {
-            "title": "Virtual Power Plants",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-347"
-        }
-      ]
-    },
-    "tech:masdar-clean-energy-company-0508430b-3b28-4465-8e55-388d0cc37700": {
-      "level": 9,
-      "explainer": "masdar-clean-energy-company",
-      "explainer_text": {
-        "headline": "Green hydrogen puts renewable power into a fuel by splitting water.",
-        "caption": "For Masdar it is an emerging line of work, beside the solar, wind and waste-to-energy projects it develops and operates."
-      },
-      "description": [
-        "Masdar, a major clean energy company jointly owned by UAE sovereign investors Mubadala, ADNOC, and ADQ, has established itself as a significant global player in renewable energy. With a substantial allocation of AED 600 billion ($163 billion) for renewable energy investments through 2050, the company actively develops and operates projects spanning solar, wind, waste-to-energy, and emerging green hydrogen initiatives across multiple continents.",
-        "The company's growth from its 2006 origins highlights the strategic alignment of capital and political will in the Gulf region to build substantial clean energy institutions. Masdar's engagement in green hydrogen, including partnerships with European entities, signals a strategic move towards next-generation clean fuels. This dual approach, with ADNOC continuing oil production while Masdar expands renewables, allows the UAE to navigate the energy transition from multiple fronts, hedging against the pace of global decarbonization.",
-        "Masdar's extensive operational portfolio and significant financial commitments solidify its position as a commercially deployed renewable energy entity. Its strategic importance lies in its ability to leverage national resources for global energy transition participation, ensuring economic benefit regardless of the speed of fossil fuel phase-out."
-      ]
-    },
-    "tech:barakah-nuclear-power-plant-392991d7-0e5c-4fba-b3b4-d7170f04beb0": {
-      "level": 9,
-      "explainer": "barakah-nuclear-power-plant",
-      "explainer_text": {
-        "headline": "Splitting fuel heats a sealed water loop, and a second loop carries that heat to the turbine.",
-        "caption": "Nothing burns to make the power, and Barakah's four APR-1400 units meet around 25% of UAE electricity demand."
-      },
-      "description": [
-        "Barakah is a four-unit nuclear power station in the United Arab Emirates, utilizing APR-1400 reactor technology. Commercial operations commenced with Unit 1 in 2021, followed by Units 2 and 3 in subsequent years, with Unit 4 achieving commercial operation in September 2024. This milestone marked the full operational status of all four units.",
-        "The plant serves as a critical source of clean baseload electricity for the UAE grid. As of June 2026, it generates approximately 40 TWh of electricity annually, meeting around 25% of the nation's electricity demand. The impact of this clean energy extends to industrial applications, as evidenced by the first export of aluminium smelted using Barakah-generated electricity in August 2025.",
-        "To ensure operational continuity and supply chain resilience, ENEC secured a diversified fuel supply agreement with Framatome in July 2025. Despite a drone strike in May 2026, the station demonstrated its robustness by maintaining its 40 TWh annual output as of June 2026, underscoring its reliability as a major clean energy provider."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1997-06",
-          "event": "KAERI presented loss-of-coolant accident analyses of safety injection options for the Korean Next Generation Reactor (later the APR-1400). The design uses direct vessel injection and a fluidic device. This is a design study, not an experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/552167",
-            "title": "Optimization of the Safety Injection System for Korean Next Generation Reactor"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2016-01-15",
-          "event": "Shin Kori Unit 3, the first Korean-designed APR-1400, was connected to the grid. It was the first full APR-1400 system to run.",
-          "confidence": "high",
-          "source": {
-            "url": "https://world-nuclear-news.org/Articles/Grid-connection-for-first-Korean-APR-1400",
-            "title": "Grid connection for first Korean APR-1400"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-08-19",
-          "event": "Barakah Unit 1 connected to the grid and began supplying electricity to the UAE, after fuel loading from February 2020 and start-up in late July.",
-          "confidence": "high",
-          "source": {
-            "url": "https://world-nuclear-news.org/Articles/UAEs-first-reactor-starts-supplying-power",
-            "title": "UAE's first reactor starts supplying power"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2021-04-06",
-          "event": "Barakah Unit 1 entered commercial operation, announced by ENEC. Electricity was then sold as a product.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.world-nuclear-news.org/articles/uae-s-first-nuclear-unit-starts-commercial-operati",
-            "title": "UAE's first nuclear unit starts commercial operation"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2024-09",
-          "event": "Unit 4 entered commercial operation, so all four Barakah units operated commercially. The plant supplies up to about 25% of UAE electricity, about 40 TWh a year.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.neimagazine.com/news/barakah-npp-fully-operational/",
-            "title": "Barakah NPP fully operational"
-          }
-        }
-      ]
-    },
     "tech:small-modular-nuclear-reactors-ad192de9-80c2-459b-8c77-d5f669c7f291": {
       "level": 8,
       "explainer": "small-modular-reactors",
@@ -6570,6 +6261,73 @@
         }
       ]
     },
+    "tech:virtual-power-plants-vpps-e3b0b93a-41eb-4283-9885-6c75e65330fc": {
+      "level": 9,
+      "explainer": "virtual-power-plants",
+      "explainer_text": {
+        "headline": "Software makes thousands of small energy devices answer the grid as one power source.",
+        "caption": "This can reduce the need for peaker plants, which are typically underused."
+      },
+      "description": [
+        "A virtual power plant (VPP) aggregates distributed energy resources, including solar, batteries, EV chargers and thermostats, into one controllable resource coordinated by software. A single VPP can aggregate thousands or even millions of assets. It responds to grid signals through cloud-based control and an internet connection to each distributed energy resource. Asset owners earn compensation for taking part, and they keep control of their comfort and needs.",
+        "A VPP can provide frequency regulation, voltage support and peak capacity. It absorbs excess renewable energy and releases it when generation drops. It also reduces reliance on gas and diesel peaker plants, which sit idle most of the year.",
+        "As of 2026, deployments manage portfolios from several megawatts to hundreds of megawatts. In Australia, several utilities enrolled tens of thousands of residential solar-plus-storage systems that provide frequency regulation and emergency reserves. On 25 June 2026, Sunrun, Tesla and Renew Home announced a framework for up to 16.8 GW of VPP capacity. Declining battery costs and growing EV adoption will expand VPP scale, and millions of EVs could provide gigawatts of flexible capacity."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2002",
+          "event": "Kirsten and Müller formally introduced the term 'Virtual Power Plant' in a German report, 'Virtuelles Kraftwerk', as aggregation of distributed generation.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.mdpi.com/1996-1073/19/4/1084",
+            "title": "AI-Driven Virtual Power Plants: A Comprehensive Review"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2002-08",
+          "event": "RWE started a field trial with 25 fuel cells in Essen and surroundings, listed among the first virtual power plant field tests in Germany.",
+          "confidence": "low",
+          "source": {
+            "url": "https://wissenschaft.de/artikel/schrumpfkur-fuer-stromer",
+            "title": "Schrumpfkur für Stromer"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-10-31",
+          "event": "Siemens and RWE Energy brought a pilot VPP online, linking nine Lister- und Lennekraftwerke hydro plants (about 8.6 MW), with RWE marketing the output on the EEX exchange.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://electricityforum.com/news/virtualgermanpowerplantgoesonline",
+            "title": "Virtual German power plant goes online"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-09",
+          "event": "Wood Mackenzie reported 37.5 GW of operating VPP capacity in North America, up 13.7% in a year, across about 1,940 deployments.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.woodmac.com/press-releases/virtual-power-plant-capacity-expands-13.7-year-over-year-to-reach-37.5-gw/",
+            "title": "Virtual power plant capacity expands 13.7% year-over-year to reach 37.5 GW"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "A virtual power plant (VPP) is a network of decentralized energy resources—such as solar panels, home batteries, electric vehicles (EVs), and smart appliances—that collectively act as a single power plant.",
+          "verdict": null,
+          "about": {
+            "title": "Virtual Power Plants",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-347"
+        }
+      ]
+    },
     "tech:small-modular-nuclear-reactors-smrs-00fc592d-765c-4899-b1f9-a9a28a20dbd7": {
       "level": 8,
       "explainer": "small-modular-reactors",
@@ -6707,6 +6465,183 @@
         }
       ]
     },
+    "tech:solid-state-transformers-ssts-1e1d5190-934b-4725-8ea2-56940095109c": {
+      "level": 7,
+      "explainer": "solid-state-transformers",
+      "explainer_text": {
+        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
+        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
+      },
+      "description": [
+        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
+        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
+        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1968-04-16",
+          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3517300A/en",
+            "title": "US3517300A - Power converter circuits having a high frequency link"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-08",
+          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
+            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2002-04",
+          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
+          "confidence": "high",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
+            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011",
+          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2012-02",
+          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
+          "confidence": "high",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "Controlling the flow of electricity to stabilize the grid",
+          "verdict": null,
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
+        },
+        {
+          "year": 2011,
+          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
+          "verdict": "partial",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
+        },
+        {
+          "year": 2011,
+          "statement": "A smart transformer that utilities can test is ready in five years.",
+          "verdict": "miss",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
+        }
+      ]
+    },
+    "tech:virtual-power-plants-vpp-1e5669f9-0827-4a41-bc74-af4473e7c4a6": {
+      "level": 9,
+      "explainer": "virtual-power-plants",
+      "explainer_text": {
+        "headline": "Software makes thousands of small energy devices answer the grid as one power source.",
+        "caption": "This can reduce the need for peaker plants, which are typically underused."
+      },
+      "description": [
+        "A virtual power plant (VPP) aggregates distributed energy resources, including solar, batteries, EV chargers and thermostats, into one controllable resource coordinated by software. A single VPP can aggregate thousands or even millions of assets. It responds to grid signals through cloud-based control and an internet connection to each distributed energy resource. Asset owners earn compensation for taking part, and they keep control of their comfort and needs.",
+        "A VPP can provide frequency regulation, voltage support and peak capacity. It absorbs excess renewable energy and releases it when generation drops. It also reduces reliance on gas and diesel peaker plants, which sit idle most of the year.",
+        "As of 2026, deployments manage portfolios from several megawatts to hundreds of megawatts. In Australia, several utilities enrolled tens of thousands of residential solar-plus-storage systems that provide frequency regulation and emergency reserves. On 25 June 2026, Sunrun, Tesla and Renew Home announced a framework for up to 16.8 GW of VPP capacity. Declining battery costs and growing EV adoption will expand VPP scale, and millions of EVs could provide gigawatts of flexible capacity."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2002",
+          "event": "Kirsten and Müller formally introduced the term 'Virtual Power Plant' in a German report, 'Virtuelles Kraftwerk', as aggregation of distributed generation.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.mdpi.com/1996-1073/19/4/1084",
+            "title": "AI-Driven Virtual Power Plants: A Comprehensive Review"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2002-08",
+          "event": "RWE started a field trial with 25 fuel cells in Essen and surroundings, listed among the first virtual power plant field tests in Germany.",
+          "confidence": "low",
+          "source": {
+            "url": "https://wissenschaft.de/artikel/schrumpfkur-fuer-stromer",
+            "title": "Schrumpfkur für Stromer"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-10-31",
+          "event": "Siemens and RWE Energy brought a pilot VPP online, linking nine Lister- und Lennekraftwerke hydro plants (about 8.6 MW), with RWE marketing the output on the EEX exchange.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://electricityforum.com/news/virtualgermanpowerplantgoesonline",
+            "title": "Virtual German power plant goes online"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-09",
+          "event": "Wood Mackenzie reported 37.5 GW of operating VPP capacity in North America, up 13.7% in a year, across about 1,940 deployments.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.woodmac.com/press-releases/virtual-power-plant-capacity-expands-13.7-year-over-year-to-reach-37.5-gw/",
+            "title": "Virtual power plant capacity expands 13.7% year-over-year to reach 37.5 GW"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "A virtual power plant (VPP) is a network of decentralized energy resources—such as solar panels, home batteries, electric vehicles (EVs), and smart appliances—that collectively act as a single power plant.",
+          "verdict": null,
+          "about": {
+            "title": "Virtual Power Plants",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-347"
+        }
+      ]
+    },
+    "tech:masdar-clean-energy-company-0508430b-3b28-4465-8e55-388d0cc37700": {
+      "level": 9,
+      "explainer": "masdar-clean-energy-company",
+      "explainer_text": {
+        "headline": "Green hydrogen puts renewable power into a fuel by splitting water.",
+        "caption": "For Masdar it is an emerging line of work, beside the solar, wind and waste-to-energy projects it develops and operates."
+      },
+      "description": [
+        "Masdar, a major clean energy company jointly owned by UAE sovereign investors Mubadala, ADNOC, and ADQ, has established itself as a significant global player in renewable energy. With a substantial allocation of AED 600 billion ($163 billion) for renewable energy investments through 2050, the company actively develops and operates projects spanning solar, wind, waste-to-energy, and emerging green hydrogen initiatives across multiple continents.",
+        "The company's growth from its 2006 origins highlights the strategic alignment of capital and political will in the Gulf region to build substantial clean energy institutions. Masdar's engagement in green hydrogen, including partnerships with European entities, signals a strategic move towards next-generation clean fuels. This dual approach, with ADNOC continuing oil production while Masdar expands renewables, allows the UAE to navigate the energy transition from multiple fronts, hedging against the pace of global decarbonization.",
+        "Masdar's extensive operational portfolio and significant financial commitments solidify its position as a commercially deployed renewable energy entity. Its strategic importance lies in its ability to leverage national resources for global energy transition participation, ensuring economic benefit regardless of the speed of fossil fuel phase-out."
+      ]
+    },
     "tech:apr-1400-nuclear-reactor-exports-804116ae-8a95-4b40-a3c8-798963ebfa1a": {
       "level": 9,
       "explainer": "apr-1400-nuclear-reactor-exports",
@@ -6738,6 +6673,71 @@
           "source": {
             "url": "https://en.wikipedia.org/wiki/APR-1400",
             "title": "APR-1400"
+          }
+        }
+      ]
+    },
+    "tech:barakah-nuclear-power-plant-392991d7-0e5c-4fba-b3b4-d7170f04beb0": {
+      "level": 9,
+      "explainer": "barakah-nuclear-power-plant",
+      "explainer_text": {
+        "headline": "Splitting fuel heats a sealed water loop, and a second loop carries that heat to the turbine.",
+        "caption": "Nothing burns to make the power, and Barakah's four APR-1400 units meet around 25% of UAE electricity demand."
+      },
+      "description": [
+        "Barakah is a four-unit nuclear power station in the United Arab Emirates, utilizing APR-1400 reactor technology. Commercial operations commenced with Unit 1 in 2021, followed by Units 2 and 3 in subsequent years, with Unit 4 achieving commercial operation in September 2024. This milestone marked the full operational status of all four units.",
+        "The plant serves as a critical source of clean baseload electricity for the UAE grid. As of June 2026, it generates approximately 40 TWh of electricity annually, meeting around 25% of the nation's electricity demand. The impact of this clean energy extends to industrial applications, as evidenced by the first export of aluminium smelted using Barakah-generated electricity in August 2025.",
+        "To ensure operational continuity and supply chain resilience, ENEC secured a diversified fuel supply agreement with Framatome in July 2025. Despite a drone strike in May 2026, the station demonstrated its robustness by maintaining its 40 TWh annual output as of June 2026, underscoring its reliability as a major clean energy provider."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1997-06",
+          "event": "KAERI presented loss-of-coolant accident analyses of safety injection options for the Korean Next Generation Reactor (later the APR-1400). The design uses direct vessel injection and a fluidic device. This is a design study, not an experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/552167",
+            "title": "Optimization of the Safety Injection System for Korean Next Generation Reactor"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2016-01-15",
+          "event": "Shin Kori Unit 3, the first Korean-designed APR-1400, was connected to the grid. It was the first full APR-1400 system to run.",
+          "confidence": "high",
+          "source": {
+            "url": "https://world-nuclear-news.org/Articles/Grid-connection-for-first-Korean-APR-1400",
+            "title": "Grid connection for first Korean APR-1400"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-08-19",
+          "event": "Barakah Unit 1 connected to the grid and began supplying electricity to the UAE, after fuel loading from February 2020 and start-up in late July.",
+          "confidence": "high",
+          "source": {
+            "url": "https://world-nuclear-news.org/Articles/UAEs-first-reactor-starts-supplying-power",
+            "title": "UAE's first reactor starts supplying power"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-04-06",
+          "event": "Barakah Unit 1 entered commercial operation, announced by ENEC. Electricity was then sold as a product.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.world-nuclear-news.org/articles/uae-s-first-nuclear-unit-starts-commercial-operati",
+            "title": "UAE's first nuclear unit starts commercial operation"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2024-09",
+          "event": "Unit 4 entered commercial operation, so all four Barakah units operated commercially. The plant supplies up to about 25% of UAE electricity, about 40 TWh a year.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.neimagazine.com/news/barakah-npp-fully-operational/",
+            "title": "Barakah NPP fully operational"
           }
         }
       ]
