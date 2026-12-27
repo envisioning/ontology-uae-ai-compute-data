@@ -6629,54 +6629,6 @@
         }
       ]
     },
-    "tech:masdar-clean-energy-company-0508430b-3b28-4465-8e55-388d0cc37700": {
-      "level": 9,
-      "explainer": "masdar-clean-energy-company",
-      "explainer_text": {
-        "headline": "Green hydrogen puts renewable power into a fuel by splitting water.",
-        "caption": "For Masdar it is an emerging line of work, beside the solar, wind and waste-to-energy projects it develops and operates."
-      },
-      "description": [
-        "Masdar, a major clean energy company jointly owned by UAE sovereign investors Mubadala, ADNOC, and ADQ, has established itself as a significant global player in renewable energy. With a substantial allocation of AED 600 billion ($163 billion) for renewable energy investments through 2050, the company actively develops and operates projects spanning solar, wind, waste-to-energy, and emerging green hydrogen initiatives across multiple continents.",
-        "The company's growth from its 2006 origins highlights the strategic alignment of capital and political will in the Gulf region to build substantial clean energy institutions. Masdar's engagement in green hydrogen, including partnerships with European entities, signals a strategic move towards next-generation clean fuels. This dual approach, with ADNOC continuing oil production while Masdar expands renewables, allows the UAE to navigate the energy transition from multiple fronts, hedging against the pace of global decarbonization.",
-        "Masdar's extensive operational portfolio and significant financial commitments solidify its position as a commercially deployed renewable energy entity. Its strategic importance lies in its ability to leverage national resources for global energy transition participation, ensuring economic benefit regardless of the speed of fossil fuel phase-out."
-      ]
-    },
-    "tech:apr-1400-nuclear-reactor-exports-804116ae-8a95-4b40-a3c8-798963ebfa1a": {
-      "level": 9,
-      "explainer": "apr-1400-nuclear-reactor-exports",
-      "explainer_text": {
-        "headline": "Four units running in the UAE show that Korea can deliver its APR-1400 reactor abroad.",
-        "caption": "In June 2025, its designer KHNP secured a contract to build a new reactor at Dukovany in the Czech Republic."
-      },
-      "description": [
-        "The APR-1400 is a 1,400 MWe pressurized water reactor designed by Korea Hydro & Nuclear Power (KHNP). As of September 2024, four APR-1400 units are operational at the UAE's Barakah plant, with a total capacity of 5.6 GW. The construction of these four units was completed in approximately a decade, demonstrating KHNP's capability in delivering large-scale nuclear projects.",
-        "South Korea's standing as a major nuclear exporter is solidified by these achievements. The successful operation of the Barakah plant represents the tangible export capacity delivered abroad by September 2024. Furthermore, in June 2025, KHNP secured a significant contract to build a new reactor at the Dukovany site in the Czech Republic, having been selected over EDF of France.",
-        "These two key export results—the operational Barakah units and the Czech Republic contract—underscore Korea's established position in the global nuclear market as of mid-2025. The APR-1400's proven deployment and recent export success highlight its commercial viability and international competitiveness."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1992",
-          "event": "Design of the Korean Next Generation Reactor (KNGR, later APR-1400) began.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/APR-1400",
-            "title": "APR-1400"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-05",
-          "event": "The Korean Institute of Nuclear Safety certified the APR1400 standard design.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/APR-1400",
-            "title": "APR-1400"
-          }
-        }
-      ]
-    },
     "tech:barakah-nuclear-power-plant-392991d7-0e5c-4fba-b3b4-d7170f04beb0": {
       "level": 9,
       "explainer": "barakah-nuclear-power-plant",
@@ -6738,6 +6690,54 @@
           "source": {
             "url": "https://www.neimagazine.com/news/barakah-npp-fully-operational/",
             "title": "Barakah NPP fully operational"
+          }
+        }
+      ]
+    },
+    "tech:masdar-clean-energy-company-0508430b-3b28-4465-8e55-388d0cc37700": {
+      "level": 9,
+      "explainer": "masdar-clean-energy-company",
+      "explainer_text": {
+        "headline": "Green hydrogen puts renewable power into a fuel by splitting water.",
+        "caption": "For Masdar it is an emerging line of work, beside the solar, wind and waste-to-energy projects it develops and operates."
+      },
+      "description": [
+        "Masdar, a major clean energy company jointly owned by UAE sovereign investors Mubadala, ADNOC, and ADQ, has established itself as a significant global player in renewable energy. With a substantial allocation of AED 600 billion ($163 billion) for renewable energy investments through 2050, the company actively develops and operates projects spanning solar, wind, waste-to-energy, and emerging green hydrogen initiatives across multiple continents.",
+        "The company's growth from its 2006 origins highlights the strategic alignment of capital and political will in the Gulf region to build substantial clean energy institutions. Masdar's engagement in green hydrogen, including partnerships with European entities, signals a strategic move towards next-generation clean fuels. This dual approach, with ADNOC continuing oil production while Masdar expands renewables, allows the UAE to navigate the energy transition from multiple fronts, hedging against the pace of global decarbonization.",
+        "Masdar's extensive operational portfolio and significant financial commitments solidify its position as a commercially deployed renewable energy entity. Its strategic importance lies in its ability to leverage national resources for global energy transition participation, ensuring economic benefit regardless of the speed of fossil fuel phase-out."
+      ]
+    },
+    "tech:apr-1400-nuclear-reactor-exports-804116ae-8a95-4b40-a3c8-798963ebfa1a": {
+      "level": 9,
+      "explainer": "apr-1400-nuclear-reactor-exports",
+      "explainer_text": {
+        "headline": "Four units running in the UAE show that Korea can deliver its APR-1400 reactor abroad.",
+        "caption": "In June 2025, its designer KHNP secured a contract to build a new reactor at Dukovany in the Czech Republic."
+      },
+      "description": [
+        "The APR-1400 is a 1,400 MWe pressurized water reactor designed by Korea Hydro & Nuclear Power (KHNP). As of September 2024, four APR-1400 units are operational at the UAE's Barakah plant, with a total capacity of 5.6 GW. The construction of these four units was completed in approximately a decade, demonstrating KHNP's capability in delivering large-scale nuclear projects.",
+        "South Korea's standing as a major nuclear exporter is solidified by these achievements. The successful operation of the Barakah plant represents the tangible export capacity delivered abroad by September 2024. Furthermore, in June 2025, KHNP secured a significant contract to build a new reactor at the Dukovany site in the Czech Republic, having been selected over EDF of France.",
+        "These two key export results—the operational Barakah units and the Czech Republic contract—underscore Korea's established position in the global nuclear market as of mid-2025. The APR-1400's proven deployment and recent export success highlight its commercial viability and international competitiveness."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1992",
+          "event": "Design of the Korean Next Generation Reactor (KNGR, later APR-1400) began.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/APR-1400",
+            "title": "APR-1400"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2002-05",
+          "event": "The Korean Institute of Nuclear Safety certified the APR1400 standard design.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/APR-1400",
+            "title": "APR-1400"
           }
         }
       ]
