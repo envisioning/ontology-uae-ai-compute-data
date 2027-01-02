@@ -4251,12 +4251,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
+          "reached_on": "1971-07",
+          "event": "William McMurray of General Electric published a thyristor \"electronic transformer\" that turns a low-frequency voltage into a roughly 10,000 Hz wave, passes it through a small isolating transformer and rebuilds it at the output. The paper reports experimental data confirming the theory.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
+            "url": "https://colab.ws/articles/10.1109%2FTIGA.1971.4181326",
+            "title": "The Thyristor Electronic Transformer: a Power Converter Using a High-Frequency Link"
           }
         },
         {
@@ -4468,6 +4468,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A single stage converts the grid's alternating current into high-voltage direct current for the racks. This equipment can sit in a power rack beside the computers, or convert medium-voltage grid power for a whole hall. Higher voltage means less current for the same power, so conductors can be thinner.",
         "The design feeds dense AI racks with less copper and fewer conversions than lower-voltage distribution. Its limit is protection: direct current never passes through zero, which makes faults hard to interrupt, and fault current can rise within microseconds."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1999",
+          "event": "Yamashita, Muroyama, Furubo and Ohtsu published a design case for a 270 V DC power supply system serving both telecom and data equipment cabinets, an early high-voltage DC proposal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1109/intlec.1999.794002",
+            "title": "270 V DC system-a highly efficient and reliable power supply system for both telecom and datacom systems"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2025-08",
+          "event": "Jinpan Technology completed the design and build of a solid-state transformer prototype for 800 V DC data center power supply.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.sohu.com/a/1081818104_122121789",
+            "title": "金盘科技：2025年8月完成HVDC 800V固态变压器样机"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-02",
+          "event": "Data center operator Chindata put Delta's solid-state transformer into its North China site, which steps medium-voltage grid power down to DC outputs of up to 800 V.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://brandnews.deltaww.com/EN/SpecialDetail/12748",
+            "title": "Delta special report"
+          }
+        }
       ]
     },
     "tech:confidential-computing-8502e104-75f6-4e96-b560-135096f1ed20": {
@@ -4496,12 +4528,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2014-10",
-          "event": "Microsoft Research's Haven runs unmodified SQL Server and Apache in shielded execution on Intel's SGX emulator, with a performance model, protecting against privileged host code.",
+          "reached_on": "2003-10",
+          "event": "David Lie, Chandramohan Thekkath and Mark Horowitz ran XOMOS, a modified IRIX, on a simulated XOM processor so that a distrusted operating system managed resources for protected applications.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/baumann",
-            "title": "Shielding Applications from an Untrusted Cloud with Haven"
+            "url": "https://www.microsoft.com/en-us/research/?p=147951",
+            "title": "Implementing an Untrusted Operating System on Trusted Hardware"
           }
         },
         {
@@ -4546,12 +4578,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2020-12-16",
-          "event": "Google Cloud Confidential VMs reach general availability on N2D, joining Azure DCsv2 (GA 2020-04-27) and AMD/Intel hardware suppliers: several suppliers in routine use.",
+          "reached_on": "2017-09-21",
+          "event": "Fortanix launched a generally available Runtime Encryption product built on Intel SGX, sold directly from its website.",
           "confidence": "high",
           "source": {
-            "url": "https://cloud.google.com/blog/products/identity-security/introducing-google-cloud-confidential-computing-with-confidential-vms",
-            "title": "Introducing Google Cloud Confidential Computing with Confidential VMs"
+            "url": "https://www.fortanix.com/company/pr/2017/09/fortanix-launches-runtime-encryption",
+            "title": "Fortanix Launches First Commercially Available Runtime Encryption Using Intel SGX"
           }
         }
       ],
@@ -4681,63 +4713,13 @@
           }
         },
         {
-          "level": 3,
-          "reached_on": "2007-10",
-          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010-05",
-          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
-            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-12-27",
-          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
-          "confidence": "high",
-          "source": {
-            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
-            "title": "虚拟同步机示范工程投运"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-12-27",
-          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.escn.com.cn/news/show-486704.html",
-            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
-            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2022-07-27",
-          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
+          "reached_on": "2001",
+          "event": "SMA launched the Sunny Island, a battery inverter that lets users build their own grid where connecting to the main network is too expensive.",
           "confidence": "medium",
           "source": {
-            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
-            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
+            "url": "https://www.sma-sunny.com/en/sma-has-turned-30/",
+            "title": "SMA has turned 30"
           }
         }
       ],
@@ -4899,6 +4881,78 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "In direct-to-chip cooling, coolant flows through a cold plate on each hot processor and picks up its heat. A distribution unit then passes that heat to the building's water loop. In immersion cooling, servers sit in a bath of fluid that does not conduct electricity.",
         "Liquids carry far more heat than air, which suits densely packed racks of powerful chips. The loop can run with warmer water, so chillers can often be reduced or removed. Bringing fluid to the hardware adds maintenance work and, in piped systems, a risk of coolant leaks."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1934",
+          "event": "Shiro Nukiyama published measurements of how much heat passes from hot metal into boiling water, the boiling behaviour that later liquid cooling of electronics draws on.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.intechopen.com/chapters/89015",
+            "title": "Chapter on boiling heat transfer citing Nukiyama (1934)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1949-04-13",
+          "event": "Albert D. Greene filed a patent for cooling electronic equipment by putting a dielectric liquid refrigerant in direct contact with its circuit elements, then condensing and reusing the vapour.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2643282",
+            "title": "US2643282A: Electronic equipment cooling means"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1963-02-06",
+          "event": "Ariel R. Davis filed a patent reporting that rectifiers cooled by a boiling non-conductive liquid ran for sustained periods at well above their rated current.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3270250",
+            "title": "US3270250A: Liquid vapor cooling of electrical components"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1968",
+          "event": "At IBM's Advanced Computing System project, Bill Mooney built a precursor computer system with circuit boards in a fluorocarbon-liquid-cooled thermal module.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://mark.people.clemson.edu/acs_technical.html",
+            "title": "Technical Description of IBM ACS Project"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1976-03",
+          "event": "The first Cray-1 supercomputer, cooled by liquid Freon in pipes, was installed at Los Alamos Scientific Laboratory for a trial period.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cray-history.net/2021/07/28/serial-number-1/",
+            "title": "Serial Number 1 aka SN1"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1980-11-12",
+          "event": "IBM introduced the 3081 mainframe, whose processor chips sat in Thermal Conduction Modules fitted with water-cooled cold plates.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/IBM_308X",
+            "title": "IBM 308X"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1987",
+          "event": "A Datamation list of mainframe makers showed that companies using liquid cooling earned 92% of mainframe revenue.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.electronics-cooling.com/2005/08/liquid-cooling-is-back/",
+            "title": "Liquid Cooling is Back"
+          }
+        }
       ],
       "forecasts": [
         {
@@ -5850,6 +5904,107 @@
         }
       ]
     },
+    "tech:nuclear-power-generation-e25cc949-3a71-49c2-b5e3-44d436091c31": {
+      "level": 9,
+      "description": [
+        "It is fully proven, and early adopters use it: 9% of global electricity generation.",
+        "No record yet: Dependencies.",
+        "Inside the reactor, atoms of fuel, mostly uranium, split and keep a chain reaction going. The released heat produces steam, which drives turbines that generate electricity. Most designs use water to carry the heat away and to slow neutrons so that the atoms keep splitting.",
+        "Reactors supply large amounts of steady, low-carbon electricity, raising steam from nuclear fission where most fossil fuel plants burn fuel. The built-in limit is waste: used fuel and other radioactive material must be safely isolated, for example deep underground."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1938-12",
+          "event": "Hahn and Strassmann found barium after bombarding uranium with neutrons, the discovery of nuclear fission (report dated 1938-12-22).",
+          "confidence": "high",
+          "source": {
+            "url": "https://physicstoday.aip.org/features/the-discovery-of-nuclear-fission",
+            "title": "The discovery of nuclear fission"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1939-05-01",
+          "event": "Joliot, von Halban and Kowarski filed a patent (priority 1939-05-01) for a heavy-water-moderated fission reactor producing useful heat and steam; later UK patent 614,156.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.nuclearsecrecy.com/?p=1098",
+            "title": "The Joliot-Halban-Kowarski reactor patents"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1942-12-02",
+          "event": "Chicago Pile-1, a graphite-uranium pile built by Fermi's team, first achieved a self-sustaining fission chain reaction.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm",
+            "title": "CP-1 critical"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1943-03",
+          "event": "CP-2, the rebuilt CP-1 pile with radiation shielding and improved controls, was completed at the Argonne site and used to test control systems, shielding and instruments as an integrated lab reactor, gathering data for the Hanford reactor design.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/opennet/manhattan-project-history/Places/MetLab/cp2-3.html",
+            "title": "Manhattan Project: Places > Metallurgical Laboratory > CP-2 and CP-3"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1943-11-04",
+          "event": "X-10 Graphite Reactor at Oak Ridge went critical as a pilot plant to prove scale-up of the reactor design for Hanford.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ornl.gov/graphite-reactor/",
+            "title": "Graphite Reactor"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1951-12-20",
+          "event": "EBR-I produced electricity from a nuclear reactor for the first time, lighting four bulbs.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+            "title": "Experimental Breeder Reactor I"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1954-06-27",
+          "event": "Obninsk plant made the first grid connection of a nuclear power plant.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Obninsk_Nuclear_Power_Plant",
+            "title": "Obninsk Nuclear Power Plant"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1955",
+          "event": "Commonwealth Edison contracted General Electric to build and commission the Dresden 1 boiling water reactor at a fixed price of $45 million.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Dresden_Generating_Station",
+            "title": "Dresden Generating Station"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1967",
+          "event": "US utilities ordered about 50 nuclear units in 1966 and 1967, close to half of the new capacity they bought, from competing reactor vendors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.inventionandtech.com/content/nuclear-power-what-went-wrong-1",
+            "title": "Nuclear Power: What Went Wrong?"
+          }
+        }
+      ]
+    },
     "tech:gas-turbine-power-generation-1509e84f-773c-4a07-95f2-1deae665eaa0": {
       "level": 9,
       "description": [
@@ -6021,107 +6176,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
-        }
-      ]
-    },
-    "tech:nuclear-power-generation-e25cc949-3a71-49c2-b5e3-44d436091c31": {
-      "level": 9,
-      "description": [
-        "It is fully proven, and early adopters use it: 9% of global electricity generation.",
-        "No record yet: Dependencies.",
-        "Inside the reactor, atoms of fuel, mostly uranium, split and keep a chain reaction going. The released heat produces steam, which drives turbines that generate electricity. Most designs use water to carry the heat away and to slow neutrons so that the atoms keep splitting.",
-        "Reactors supply large amounts of steady, low-carbon electricity, raising steam from nuclear fission where most fossil fuel plants burn fuel. The built-in limit is waste: used fuel and other radioactive material must be safely isolated, for example deep underground."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1938-12",
-          "event": "Hahn and Strassmann found barium after bombarding uranium with neutrons, the discovery of nuclear fission (report dated 1938-12-22).",
-          "confidence": "high",
-          "source": {
-            "url": "https://physicstoday.aip.org/features/the-discovery-of-nuclear-fission",
-            "title": "The discovery of nuclear fission"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1939-05-01",
-          "event": "Joliot, von Halban and Kowarski filed a patent (priority 1939-05-01) for a heavy-water-moderated fission reactor producing useful heat and steam; later UK patent 614,156.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.nuclearsecrecy.com/?p=1098",
-            "title": "The Joliot-Halban-Kowarski reactor patents"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1942-12-02",
-          "event": "Chicago Pile-1, a graphite-uranium pile built by Fermi's team, first achieved a self-sustaining fission chain reaction.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1942-1944_pu/cp-1_critical.htm",
-            "title": "CP-1 critical"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1943-03",
-          "event": "CP-2, the rebuilt CP-1 pile with radiation shielding and improved controls, was completed at the Argonne site and used to test control systems, shielding and instruments as an integrated lab reactor, gathering data for the Hanford reactor design.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/opennet/manhattan-project-history/Places/MetLab/cp2-3.html",
-            "title": "Manhattan Project: Places > Metallurgical Laboratory > CP-2 and CP-3"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1943-11-04",
-          "event": "X-10 Graphite Reactor at Oak Ridge went critical as a pilot plant to prove scale-up of the reactor design for Hanford.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ornl.gov/graphite-reactor/",
-            "title": "Graphite Reactor"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1951-12-20",
-          "event": "EBR-I produced electricity from a nuclear reactor for the first time, lighting four bulbs.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
-            "title": "Experimental Breeder Reactor I"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1954-06-27",
-          "event": "Obninsk plant made the first grid connection of a nuclear power plant.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Obninsk_Nuclear_Power_Plant",
-            "title": "Obninsk Nuclear Power Plant"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1955",
-          "event": "Commonwealth Edison contracted General Electric to build and commission the Dresden 1 boiling water reactor at a fixed price of $45 million.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Dresden_Generating_Station",
-            "title": "Dresden Generating Station"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "1967",
-          "event": "US utilities ordered about 50 nuclear units in 1966 and 1967, close to half of the new capacity they bought, from competing reactor vendors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.inventionandtech.com/content/nuclear-power-what-went-wrong-1",
-            "title": "Nuclear Power: What Went Wrong?"
-          }
         }
       ]
     }
